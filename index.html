@@ -2,9 +2,9 @@
 <html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>合眾佳信汽車用品有限公司 | Goldwill Mutual Auto Accessories</title>
+        <title>順恒拆車配件 | 二手車零件專門店</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="合眾佳信汽車用品有限公司 Goldwill Mutual Auto Accessories Ltd. — 葵涌光輝街專業汽車用品及配件供應商。">
+        <meta name="description" content="順恒拆車配件 — 新界專業二手車拆車零件供應商。各類車型原廠拆落零件，價格實惠，品質有保證。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,9 +34,9 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
-            /* Top info banner — deep amber/gold for accessories/retail */
+            /* Top info banner — dark slate industrial */
             .info-bar {
-                background: #78350f;
+                background: #1c1917;
                 color: #fff;
                 text-align: center;
                 padding: 10px 0;
@@ -45,11 +45,11 @@
                 letter-spacing: 0.03em;
             }
             .info-bar a {
-                color: #fde68a;
+                color: #fb923c;
                 text-decoration: underline;
             }
             .service-card {
-                border-left: 4px solid #d97706;
+                border-left: 4px solid #ea580c;
                 padding-left: 16px;
                 margin-bottom: 24px;
                 text-align: left;
@@ -61,9 +61,15 @@
                 margin-bottom: 0;
                 font-size: 0.9em;
             }
-            .btn--amber {
-                background-color: #d97706 !important;
-                border-color: #d97706 !important;
+            .btn--slate {
+                background-color: #1c1917 !important;
+                border-color: #ea580c !important;
+                color: #fb923c !important;
+            }
+            .btn--orange {
+                background-color: #ea580c !important;
+                border-color: #ea580c !important;
+                color: #fff !important;
             }
             .brand-strip {
                 display: flex;
@@ -73,27 +79,40 @@
                 margin-top: 24px;
             }
             .brand-tag {
-                background: #fffbeb;
-                border: 1px solid #fde68a;
+                background: #fff7ed;
+                border: 1px solid #fed7aa;
                 border-radius: 4px;
                 padding: 8px 18px;
                 font-size: 0.85em;
                 font-weight: 600;
-                color: #78350f;
+                color: #7c2d12;
                 letter-spacing: 0.03em;
             }
-            /* Category pill */
-            .cat-pill {
+            /* Parts category pills */
+            .part-pill {
                 display: inline-block;
-                background: #fef3c7;
-                border: 1px solid #fcd34d;
+                background: #292524;
+                border: 1px solid #44403c;
                 border-radius: 20px;
-                padding: 4px 14px;
+                padding: 5px 14px;
                 font-size: 0.78em;
                 font-weight: 700;
-                color: #92400e;
+                color: #fb923c;
                 margin: 4px;
                 letter-spacing: 0.04em;
+            }
+            /* Savings highlight */
+            .savings-badge {
+                display: inline-block;
+                background: #ea580c;
+                color: #fff;
+                font-size: 0.8em;
+                font-weight: 700;
+                padding: 4px 12px;
+                border-radius: 4px;
+                margin-left: 8px;
+                vertical-align: middle;
+                letter-spacing: 0.03em;
             }
         </style>
     </head>
@@ -102,8 +121,8 @@
 
         <!-- TOP INFO BAR -->
         <div class="info-bar">
-            <span data-zh="🛒 合眾佳信汽車用品 · 葵涌汽車配件專門店：" data-en="🛒 Goldwill Mutual Auto Accessories · Kwai Chung Auto Parts Specialist: ">🛒 合眾佳信汽車用品 · 葵涌汽車配件專門店：</span>
-            <a href="tel:+85224289193">2428 9193</a>
+            <span data-zh="🔩 順恒拆車配件 · 新界二手原廠零件專門店：" data-en="🔩 Shun Hang Auto Parts · New Territories Used OEM Parts Specialist: ">🔩 順恒拆車配件 · 新界二手原廠零件專門店：</span>
+            <a href="tel:+85298303566">9830 3566</a>
         </div>
 
         <div class="nav-container">
@@ -112,9 +131,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="合眾佳信汽車用品有限公司" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="合眾佳信汽車用品有限公司" src="img/logo-light.png" />
-                                <span class="firm-name" data-zh="合眾佳信汽車用品" data-en="Goldwill Mutual Auto">合眾佳信汽車用品</span>
+                                <img class="logo logo-dark" alt="順恒拆車配件" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="順恒拆車配件" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="順恒拆車配件" data-en="Shun Hang Auto Parts">順恒拆車配件</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -132,17 +151,17 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="合眾佳信汽車用品有限公司" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="合眾佳信汽車用品有限公司" src="img/logo-light.png" />
-                                    <span class="firm-name" data-zh="合眾佳信汽車用品" data-en="Goldwill Mutual Auto">合眾佳信汽車用品</span>
+                                    <img class="logo logo-dark" alt="順恒拆車配件" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="順恒拆車配件" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="順恒拆車配件" data-en="Shun Hang Auto Parts">順恒拆車配件</span>
                                 </a>
                             </div>
                         </div>
                         <div class="col-lg-9 col-md-8 text-right text-left-xs text-left-sm">
                             <div class="bar__module">
                                 <ul class="menu-horizontal text-left">
-                                    <li><a href="#products" data-zh="產品系列" data-en="Products">產品系列</a></li>
-                                    <li><a href="#brands" data-zh="品牌" data-en="Brands">品牌</a></li>
+                                    <li><a href="#parts" data-zh="零件類別" data-en="Parts">零件類別</a></li>
+                                    <li><a href="#vehicles" data-zh="適用車型" data-en="Vehicles">適用車型</a></li>
                                     <li><a href="#why-us" data-zh="為何選擇我們" data-en="Why Us">為何選擇我們</a></li>
                                     <li><a href="#about" data-zh="關於我們" data-en="About">關於我們</a></li>
                                     <li><a href="#contact" data-zh="聯絡我們" data-en="Contact">聯絡我們</a></li>
@@ -152,8 +171,8 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85224289193"
-                                    class="btn btn--sm btn--primary type--uppercase btn--amber">
+                                <a href="tel:+85298303566"
+                                    class="btn btn--sm type--uppercase btn--orange">
                                     <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Now">📞 立即致電</span>
                                 </a>
                             </div>
@@ -171,30 +190,30 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-zh="汽車用品 · 配件供應 · 葵涌專門店" data-en="Auto Accessories · Parts Supply · Kwai Chung Specialist">汽車用品 · 配件供應 · 葵涌專門店</h1>
-                                <p class="lead" data-zh="合眾佳信汽車用品有限公司，葵涌光輝街專業汽車用品及配件供應商。多款品牌貨品齊備，由汽車護理用品到功能性改裝配件，一站式滿足您的愛車用品需求。" data-en="Goldwill Mutual Auto Accessories Ltd. — professional auto accessories and parts supplier on Kwong Fai Circuit, Kwai Chung. Comprehensive brand selection from car care products to functional accessories, one-stop for all your vehicle accessory needs.">
-                                    合眾佳信汽車用品有限公司，葵涌光輝街專業汽車用品及配件供應商。多款品牌貨品齊備，由汽車護理用品到功能性改裝配件，一站式滿足您的愛車用品需求。
+                                <h1 data-zh="拆車零件 · 原廠品質 · 實惠價格" data-en="Used OEM Parts · Original Quality · Affordable Price">拆車零件 · 原廠品質 · 實惠價格</h1>
+                                <p class="lead" data-zh="順恒拆車配件，新界專業拆車零件供應商。提供各類車型的原廠拆落二手零件，品質可靠，價格遠比全新零件實惠，是車廠、維修師傅及車主的首選二手零件來源。" data-en="Shun Hang Auto Parts — New Territories specialist in used OEM parts. We supply genuine used parts from dismantled vehicles across all makes and models. Reliable quality at a fraction of new parts prices — the first choice for workshops, mechanics, and car owners seeking used parts.">
+                                    順恒拆車配件，新界專業拆車零件供應商。提供各類車型的原廠拆落二手零件，品質可靠，價格遠比全新零件實惠，是車廠、維修師傅及車主的首選二手零件來源。
                                 </p>
                                 <div style="margin-bottom:20px;">
-                                    <span class="cat-pill" data-zh="🛡️ 汽車護理" data-en="🛡️ Car Care">🛡️ 汽車護理</span>
-                                    <span class="cat-pill" data-zh="📷 行車記錄儀" data-en="📷 Dashcam">📷 行車記錄儀</span>
-                                    <span class="cat-pill" data-zh="💡 車燈升級" data-en="💡 Lighting">💡 車燈升級</span>
-                                    <span class="cat-pill" data-zh="🔧 功能配件" data-en="🔧 Accessories">🔧 功能配件</span>
-                                    <span class="cat-pill" data-zh="🪟 隔熱貼" data-en="🪟 Window Tint">🪟 隔熱貼</span>
-                                    <span class="cat-pill" data-zh="🧹 內外護理" data-en="🧹 Detailing">🧹 內外護理</span>
+                                    <span class="part-pill" data-zh="🚗 引擎及波箱" data-en="🚗 Engine &amp; Gearbox">🚗 引擎及波箱</span>
+                                    <span class="part-pill" data-zh="🛞 懸掛系統" data-en="🛞 Suspension">🛞 懸掛系統</span>
+                                    <span class="part-pill" data-zh="💡 車燈及電器" data-en="💡 Lights &amp; Electrics">💡 車燈及電器</span>
+                                    <span class="part-pill" data-zh="🚪 車身及鈑金" data-en="🚪 Body &amp; Panels">🚪 車身及鈑金</span>
+                                    <span class="part-pill" data-zh="❄️ 冷氣系統" data-en="❄️ AC System">❄️ 冷氣系統</span>
+                                    <span class="part-pill" data-zh="🔧 各類小零件" data-en="🔧 Misc Parts">🔧 各類小零件</span>
                                 </div>
-                                <a href="tel:+85224289193"
-                                    class="btn btn--primary type--uppercase btn--amber">
-                                    <span class="btn__text" data-zh="📞 立即致電查詢" data-en="📞 Call Us Now">📞 立即致電查詢</span>
+                                <a href="tel:+85298303566"
+                                    class="btn type--uppercase btn--orange">
+                                    <span class="btn__text" data-zh="📞 致電查詢零件" data-en="📞 Call to Enquire">📞 致電查詢零件</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-zh="或" data-en="or">或</span>
-                                    <a href="#products" data-zh="了解我們的產品" data-en="explore our products">了解我們的產品</a>
+                                    <a href="#parts" data-zh="了解我們的零件類別" data-en="explore our parts categories">了解我們的零件類別</a>
                                 </span>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="合眾佳信汽車用品有限公司" src="img/device-3.png" />
+                            <img alt="順恒拆車配件" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -206,9 +225,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-zh="葵涌光輝街汽車用品專門店 · 多品牌貨品齊備 · 零售批發均可 · 專業建議 · 價格合理"
-                                data-en="Auto accessories specialist on Kwong Fai Circuit, Kwai Chung · Multi-brand comprehensive stock · Retail &amp; wholesale · Expert advice · Competitive pricing">
-                                葵涌光輝街汽車用品專門店 · 多品牌貨品齊備 · 零售批發均可 · 專業建議 · 價格合理
+                                data-zh="新界二手拆車零件專門店 · 原廠拆落零件 · 各類車型均有 · 零售批發均可 · 價格實惠 · 歡迎車廠查詢"
+                                data-en="New Territories Used OEM Parts Specialist · Genuine Dismantled Parts · All Vehicle Makes · Retail &amp; Wholesale · Affordable Prices · Workshops Welcome">
+                                新界二手拆車零件專門店 · 原廠拆落零件 · 各類車型均有 · 零售批發均可 · 價格實惠 · 歡迎車廠查詢
                             </span>
                         </div>
                     </div>
@@ -220,53 +239,53 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="數字見真章" data-en="Numbers That Speak for Themselves">數字見真章</h2>
-                            <p class="lead" data-zh="合眾佳信以多年汽車用品行業經驗，豐富的品牌及產品選擇，為車主及業界提供最優質的汽車用品採購體驗。" data-en="Goldwill Mutual brings years of auto accessories industry experience and a rich brand and product selection — providing the best auto accessories sourcing experience for car owners and the trade alike.">
-                                合眾佳信以多年汽車用品行業經驗，豐富的品牌及產品選擇，為車主及業界提供最優質的汽車用品採購體驗。
+                            <h2 data-zh="為何選擇二手拆車零件？" data-en="Why Choose Used Dismantled Parts?">為何選擇二手拆車零件？</h2>
+                            <p class="lead" data-zh="拆車零件是原廠拆落的正廠零件，品質遠勝副廠貨，價格卻遠低於全新原廠零件，是精明車主及業界的最佳選擇。" data-en="Dismantled parts are genuine OEM parts removed from donor vehicles — far superior in quality to aftermarket alternatives, yet far cheaper than brand new OEM parts. The smart choice for savvy car owners and the trade.">
+                                拆車零件是原廠拆落的正廠零件，品質遠勝副廠貨，價格卻遠低於全新原廠零件，是精明車主及業界的最佳選擇。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
+                                <h2 class="color--primary">原廠</h2>
+                                <h5 data-zh="正廠零件品質" data-en="Genuine OEM Quality">正廠零件品質</h5>
+                                <p data-zh="拆車零件均為原廠正廠零件，非副廠貨，品質有保障，與原車完全配合。" data-en="All dismantled parts are genuine OEM — not aftermarket, quality assured, and a perfect fit for your vehicle.">拆車零件均為原廠正廠零件，非副廠貨，品質有保障，與原車完全配合。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="feature feature--bordered text-center">
+                                <h2 class="color--primary">省錢</h2>
+                                <h5 data-zh="遠低於全新零件" data-en="Far Below New Parts Price">遠低於全新零件</h5>
+                                <p data-zh="拆車零件價格一般只需全新原廠零件的三至六成，大幅節省維修費用。" data-en="Used OEM parts typically cost just 30–60% of new OEM parts — dramatically reducing your repair costs.">拆車零件價格一般只需全新原廠零件的三至六成，大幅節省維修費用。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="feature feature--bordered text-center">
+                                <h2 class="color--primary">齊全</h2>
+                                <h5 data-zh="零件類別豐富" data-en="Comprehensive Parts Range">零件類別豐富</h5>
+                                <p data-zh="由引擎波箱到車身鈑金、電器燈具，各類拆車零件均有供應。" data-en="From engines and gearboxes to body panels and electrics — a comprehensive range of dismantled parts available.">由引擎波箱到車身鈑金、電器燈具，各類拆車零件均有供應。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">多年</h2>
-                                <h5 data-zh="行業經驗" data-en="Industry Experience">行業經驗</h5>
-                                <p data-zh="深耕汽車用品行業多年，對各類產品及品牌有深入了解。" data-en="Years of experience in the auto accessories industry with deep knowledge of all product categories and brands.">深耕汽車用品行業多年，對各類產品及品牌有深入了解。</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">多品牌</h2>
-                                <h5 data-zh="產品選擇豐富" data-en="Wide Brand Selection">產品選擇豐富</h5>
-                                <p data-zh="備有多款國際知名汽車用品品牌，產品類別齊全，滿足各類需求。" data-en="Stocking multiple internationally recognised auto accessory brands across all product categories.">備有多款國際知名汽車用品品牌，產品類別齊全，滿足各類需求。</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">零批</h2>
-                                <h5 data-zh="零售批發均可" data-en="Retail &amp; Wholesale">零售批發均可</h5>
-                                <p data-zh="歡迎個人車主零售選購，亦歡迎車廠、改裝店等業界批發採購。" data-en="Welcome to individual car owners for retail, as well as workshops and accessory shops for wholesale trade purchases.">歡迎個人車主零售選購，亦歡迎車廠、改裝店等業界批發採購。</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">專業</h2>
-                                <h5 data-zh="選購建議服務" data-en="Expert Product Advice">選購建議服務</h5>
-                                <p data-zh="專業人員為您提供產品選購建議，確保您選購到最合適的汽車用品。" data-en="Professional staff provide product selection advice to ensure you choose the most suitable accessories for your vehicle.">專業人員為您提供產品選購建議，確保您選購到最合適的汽車用品。</p>
+                                <h5 data-zh="行業豐富經驗" data-en="Industry Experience">行業豐富經驗</h5>
+                                <p data-zh="多年拆車零件行業經驗，對各車型零件型號及互換性有深入了解。" data-en="Years of experience in the dismantled parts industry — deep knowledge of part numbers and cross-compatibility across all vehicle models.">多年拆車零件行業經驗，對各車型零件型號及互換性有深入了解。</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- PRODUCTS -->
-            <section id="products" class="text-center">
+            <!-- PARTS CATEGORIES -->
+            <section id="parts" class="text-center">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="我們的產品系列" data-en="Our Product Range">我們的產品系列</h2>
-                            <p class="lead" data-zh="合眾佳信提供全面的汽車用品及配件，由日常護理到功能性升級，讓您的愛車更安全、更舒適、更個性化。" data-en="Goldwill Mutual offers a comprehensive range of auto accessories and parts — from everyday care products to functional upgrades, making your vehicle safer, more comfortable, and more personalised.">
-                                合眾佳信提供全面的汽車用品及配件，由日常護理到功能性升級，讓您的愛車更安全、更舒適、更個性化。
+                            <h2 data-zh="主要零件類別" data-en="Main Parts Categories">主要零件類別</h2>
+                            <p class="lead" data-zh="順恒拆車配件提供廣泛的拆車零件類別，歡迎致電查詢您所需的零件型號及車型，我們盡力為您配對最合適的二手原廠零件。" data-en="Shun Hang Auto Parts offers a wide range of dismantled parts categories. Call to enquire about the part numbers and vehicle models you need — we'll do our best to match the right used OEM parts for you.">
+                                順恒拆車配件提供廣泛的拆車零件類別，歡迎致電查詢您所需的零件型號及車型，我們盡力為您配對最合適的二手原廠零件。
                             </p>
                         </div>
                     </div>
@@ -275,51 +294,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Camera"></i>
-                                <span class="h5" data-zh="行車安全配件" data-en="Safety Accessories">行車安全配件</span>
+                                <i class="icon icon--sm block icon-Car"></i>
+                                <span class="h5" data-zh="動力及傳動" data-en="Powertrain">動力及傳動</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="行車安全配件" src="img/device-6.png" />
+                                            <img alt="引擎波箱拆車零件" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="行車安全配件" data-en="Driving Safety Accessories">行車安全配件</h3>
-                                                <p class="lead" data-zh="行車安全配件是每位車主不可或缺的投資。合眾佳信備有多款優質的行車安全配件，讓您每一次出行都有全面的保障。" data-en="Safety accessories are an essential investment for every car owner. Goldwill Mutual stocks a wide range of quality driving safety accessories to give you comprehensive protection on every journey.">
-                                                    行車安全配件是每位車主不可或缺的投資。合眾佳信備有多款優質的行車安全配件，讓您每一次出行都有全面的保障。
+                                                <h3 data-zh="引擎、波箱及傳動系統零件" data-en="Engine, Gearbox &amp; Drivetrain Parts">引擎、波箱及傳動系統零件</h3>
+                                                <p class="lead" data-zh="動力及傳動系統零件是最常見的拆車零件需求。全新原廠引擎及波箱價格高昂，選用順恒的拆車零件，以實惠價格獲得原廠品質的動力系統零件。" data-en="Powertrain parts are among the most commonly sought dismantled parts. New OEM engines and gearboxes are extremely expensive — choose Shun Hang's used OEM parts for original quality at an affordable price.">
+                                                    動力及傳動系統零件是最常見的拆車零件需求。全新原廠引擎及波箱價格高昂，選用順恒的拆車零件，以實惠價格獲得原廠品質的動力系統零件。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="產品包括：高清行車記錄儀（前後雙鏡頭、4K超清）、倒後鏡頭系統、盲點監測系統、胎壓監測系統（TPMS）及停車感應器。" data-en="Products include: HD dashcams (front and rear dual camera, 4K ultra HD), reversing camera systems, blind spot monitoring, tyre pressure monitoring systems (TPMS), and parking sensors.">
-                                                    產品包括：高清行車記錄儀（前後雙鏡頭、4K超清）、倒後鏡頭系統、盲點監測系統、胎壓監測系統（TPMS）及停車感應器。
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Sun"></i>
-                                <span class="h5" data-zh="車廂舒適升級" data-en="Comfort Upgrades">車廂舒適升級</span>
-                            </div>
-                            <div class="tab__content">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-md-7">
-                                            <img alt="車廂舒適升級配件" src="img/device-2.png" />
-                                        </div>
-                                        <div class="col-md-5 col-lg-4">
-                                            <div class="mt--1">
-                                                <h3 data-zh="車廂舒適升級配件" data-en="Interior Comfort Upgrade Accessories">車廂舒適升級配件</h3>
-                                                <p class="lead" data-zh="讓您的車廂更舒適、更實用。合眾佳信備有各類車廂升級配件，改善駕駛及乘坐體驗，讓每一程都更享受。" data-en="Make your interior more comfortable and practical. Goldwill Mutual stocks a variety of interior upgrade accessories to improve the driving and passenger experience on every journey.">
-                                                    讓您的車廂更舒適、更實用。合眾佳信備有各類車廂升級配件，改善駕駛及乘坐體驗，讓每一程都更享受。
-                                                </p>
-                                                <hr class="short" />
-                                                <p data-zh="產品包括：隔熱窗貼、GPS導航支架、抬頭顯示器（HUD）、無線充電板、USB車載充電器、座椅保護套及各類車廂收納配件。" data-en="Products include: window tinting film, GPS navigation mounts, HUD displays, wireless charging pads, USB car chargers, seat protectors, and various interior organiser accessories.">
-                                                    產品包括：隔熱窗貼、GPS導航支架、抬頭顯示器（HUD）、無線充電板、USB車載充電器、座椅保護套及各類車廂收納配件。
+                                                <p data-zh="零件包括：拆落引擎總成、自動及手動波箱、差速器、傳動軸、引擎附件（水泵、冷氣泵、發電機、起動機）及各類引擎內部零件。" data-en="Parts include: complete engine assemblies, automatic and manual gearboxes, differentials, driveshafts, engine accessories (water pump, AC compressor, alternator, starter motor), and all internal engine components.">
+                                                    零件包括：拆落引擎總成、自動及手動波箱、差速器、傳動軸、引擎附件（水泵、冷氣泵、發電機、起動機）及各類引擎內部零件。
                                                 </p>
                                             </div>
                                         </div>
@@ -330,23 +322,50 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Wrench"></i>
-                                <span class="h5" data-zh="護理及維護用品" data-en="Care &amp; Maintenance">護理及維護用品</span>
+                                <span class="h5" data-zh="車身及懸掛" data-en="Body &amp; Suspension">車身及懸掛</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="汽車護理及維護用品" src="img/device-2.png" />
+                                            <img alt="車身鈑金及懸掛零件" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="汽車護理及維護用品" data-en="Car Care &amp; Maintenance Products">汽車護理及維護用品</h3>
-                                                <p class="lead" data-zh="愛車的外觀及內在護理同樣重要。合眾佳信備有各類優質汽車護理用品，讓您的愛車時刻保持最佳狀態。" data-en="Caring for your car's exterior and interior are equally important. Goldwill Mutual stocks a wide range of quality car care products to keep your vehicle in top condition at all times.">
-                                                    愛車的外觀及內在護理同樣重要。合眾佳信備有各類優質汽車護理用品，讓您的愛車時刻保持最佳狀態。
+                                                <h3 data-zh="車身鈑金及懸掛系統零件" data-en="Body Panels &amp; Suspension Parts">車身鈑金及懸掛系統零件</h3>
+                                                <p class="lead" data-zh="車身鈑金及懸掛零件碰撞後往往需要更換，全新原廠鈑金價格高昂。順恒提供各車型的原廠拆落鈑金及懸掛零件，大幅節省維修成本。" data-en="Body panels and suspension parts often need replacement after a collision. New OEM panels are extremely costly. Shun Hang supplies genuine used OEM body and suspension parts for all makes, dramatically reducing repair costs.">
+                                                    車身鈑金及懸掛零件碰撞後往往需要更換，全新原廠鈑金價格高昂。順恒提供各車型的原廠拆落鈑金及懸掛零件，大幅節省維修成本。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="產品包括：車身護理蠟及鍍膜產品、輪胎護理用品、擋風玻璃撥水劑、車廂清潔用品、機油添加劑及各類汽車維護用品。" data-en="Products include: car wax and ceramic coating products, tyre care products, windscreen water repellent, interior cleaning products, oil additives, and various car maintenance supplies.">
-                                                    產品包括：車身護理蠟及鍍膜產品、輪胎護理用品、擋風玻璃撥水劑、車廂清潔用品、機油添加劑及各類汽車維護用品。
+                                                <p data-zh="零件包括：引擎蓋、翼子板、車門、後行李廂蓋、保險桿、避震器、士撻臂、車軚鐵、連桿及各類懸掛系統零件。" data-en="Parts include: bonnets, fenders, doors, boot lids, bumpers, shock absorbers, control arms, wheel hubs, tie rods, and all suspension system components.">
+                                                    零件包括：引擎蓋、翼子板、車門、後行李廂蓋、保險桿、避震器、士撻臂、車軚鐵、連桿及各類懸掛系統零件。
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="tab__title text-center">
+                                <i class="icon icon--sm block icon-Target-Market"></i>
+                                <span class="h5" data-zh="電器及其他" data-en="Electrics &amp; Others">電器及其他</span>
+                            </div>
+                            <div class="tab__content">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-7">
+                                            <img alt="車燈電器及其他零件" src="img/device-2.png" />
+                                        </div>
+                                        <div class="col-md-5 col-lg-4">
+                                            <div class="mt--1">
+                                                <h3 data-zh="車燈、電器及其他拆車零件" data-en="Lights, Electrics &amp; Other Dismantled Parts">車燈、電器及其他拆車零件</h3>
+                                                <p class="lead" data-zh="電器及燈具類拆車零件種類繁多，全新原廠價格往往出人意料地高。順恒備有各類電器及燈具拆車零件，以實惠價格為您解決問題。" data-en="Electrical and lighting dismantled parts cover a wide range — and new OEM prices are often surprisingly high. Shun Hang stocks a wide variety of used electrical and lighting parts at affordable prices.">
+                                                    電器及燈具類拆車零件種類繁多，全新原廠價格往往出人意料地高。順恒備有各類電器及燈具拆車零件，以實惠價格為您解決問題。
+                                                </p>
+                                                <hr class="short" />
+                                                <p data-zh="零件包括：頭燈、尾燈、霧燈、車窗升降馬達、車鎖系統、電子控制單元（ECU）、儀錶板、冷氣系統零件及各類電器零件。" data-en="Parts include: headlights, taillights, fog lights, window regulators, door lock assemblies, ECU, instrument clusters, AC system components, and all types of electrical parts.">
+                                                    零件包括：頭燈、尾燈、霧燈、車窗升降馬達、車鎖系統、電子控制單元（ECU）、儀錶板、冷氣系統零件及各類電器零件。
                                                 </p>
                                             </div>
                                         </div>
@@ -358,30 +377,32 @@
                 </div>
             </section>
 
-            <!-- BRANDS -->
-            <section id="brands" class="text-center bg--secondary">
+            <!-- VEHICLES -->
+            <section id="vehicles" class="text-center bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="主要品牌" data-en="Brands We Carry">主要品牌</h2>
-                            <p class="lead" data-zh="合眾佳信代理及供應多款國際知名汽車用品品牌，品質有保證，歡迎致電查詢具體產品及型號。" data-en="Goldwill Mutual distributes and supplies multiple internationally recognised auto accessory brands with guaranteed quality — call to enquire about specific products and models.">
-                                合眾佳信代理及供應多款國際知名汽車用品品牌，品質有保證，歡迎致電查詢具體產品及型號。
+                            <h2 data-zh="適用車型" data-en="Vehicle Makes We Cover">適用車型</h2>
+                            <p class="lead" data-zh="順恒拆車配件提供多款日系、歐系及韓系車型的拆車零件，歡迎致電查詢您所需車型的零件是否有現貨。" data-en="Shun Hang Auto Parts supplies dismantled parts for many Japanese, European, and Korean vehicle makes — call to enquire about stock availability for your vehicle model.">
+                                順恒拆車配件提供多款日系、歐系及韓系車型的拆車零件，歡迎致電查詢您所需車型的零件是否有現貨。
                             </p>
                             <div class="brand-strip">
-                                <span class="brand-tag">Blackvue</span>
-                                <span class="brand-tag">Viofo</span>
-                                <span class="brand-tag">Thinkware</span>
-                                <span class="brand-tag">Garmin</span>
-                                <span class="brand-tag">Mio</span>
-                                <span class="brand-tag">3M</span>
-                                <span class="brand-tag">Sonax</span>
-                                <span class="brand-tag">Meguiar's</span>
-                                <span class="brand-tag">Turtle Wax</span>
-                                <span class="brand-tag">Chemical Guys</span>
-                                <span class="brand-tag">Rain-X</span>
-                                <span class="brand-tag">Bosch</span>
+                                <span class="brand-tag">Toyota</span>
+                                <span class="brand-tag">Honda</span>
+                                <span class="brand-tag">Nissan</span>
+                                <span class="brand-tag">Mazda</span>
+                                <span class="brand-tag">Mitsubishi</span>
+                                <span class="brand-tag">Subaru</span>
+                                <span class="brand-tag">Lexus</span>
+                                <span class="brand-tag">BMW</span>
+                                <span class="brand-tag">Mercedes-Benz</span>
+                                <span class="brand-tag">Volkswagen</span>
+                                <span class="brand-tag">Audi</span>
+                                <span class="brand-tag">Hyundai</span>
+                                <span class="brand-tag">Kia</span>
+                                <span class="brand-tag">Ford</span>
                             </div>
-                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 產品供應視乎庫存及代理安排而定，詳情請致電查詢。" data-en="* Product availability subject to stock and distribution arrangements. Please call for details.">* 產品供應視乎庫存及代理安排而定，詳情請致電查詢。</p>
+                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 零件庫存視乎拆車情況而定，詳情請致電查詢。不同批次零件情況各異，建議先致電確認。" data-en="* Parts stock depends on current dismantled vehicle inventory. Please call to confirm availability. Condition varies by batch — always call to verify before visiting.">* 零件庫存視乎拆車情況而定，詳情請致電查詢。不同批次零件情況各異，建議先致電確認。</p>
                         </div>
                     </div>
                 </div>
@@ -392,39 +413,39 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="為何選擇合眾佳信" data-en="Why Choose Goldwill Mutual">為何選擇合眾佳信</h2>
-                            <p class="lead" data-zh="「合眾佳信」代表集眾之力、品質優良、誠信可靠。我們以這份精神，為每一位客戶提供最優質的汽車用品選購體驗。" data-en="'Goldwill Mutual' represents united strength, quality excellence, and reliable integrity. With this spirit, we provide the best auto accessories sourcing experience for every customer.">
-                                「合眾佳信」代表集眾之力、品質優良、誠信可靠。我們以這份精神，為每一位客戶提供最優質的汽車用品選購體驗。
+                            <h2 data-zh="為何選擇順恒拆車配件" data-en="Why Choose Shun Hang Auto Parts">為何選擇順恒拆車配件</h2>
+                            <p class="lead" data-zh="選購拆車零件，信譽及經驗至關重要。順恒多年來以誠信及專業知識，成為新界區業界及車主信賴的拆車零件供應商。" data-en="When sourcing used parts, reputation and experience are critical. Shun Hang has built trust through integrity and specialist knowledge, becoming the go-to used parts supplier for the trade and car owners in the New Territories.">
+                                選購拆車零件，信譽及經驗至關重要。順恒多年來以誠信及專業知識，成為新界區業界及車主信賴的拆車零件供應商。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🛒 多品牌產品齊備" data-en="🛒 Multi-Brand Comprehensive Stock">🛒 多品牌產品齊備</h5>
-                                <p data-zh="備有多款國際知名汽車用品品牌，產品類別齊全，一站式滿足您所有汽車用品需求。" data-en="Multiple internationally recognised auto accessory brands across all product categories — one stop for all your auto accessory needs.">備有多款國際知名汽車用品品牌，產品類別齊全，一站式滿足您所有汽車用品需求。</p>
+                                <h5 data-zh="✅ 原廠正廠零件" data-en="✅ Genuine OEM Parts Only">✅ 原廠正廠零件</h5>
+                                <p data-zh="順恒只供應原廠拆落正廠零件，非副廠仿製品，確保與您的愛車完美配合，安裝後可靠耐用。" data-en="Shun Hang supplies only genuine OEM dismantled parts — not aftermarket imitations, ensuring a perfect fit for your vehicle and reliable performance after installation.">順恒只供應原廠拆落正廠零件，非副廠仿製品，確保與您的愛車完美配合，安裝後可靠耐用。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🏭 零售批發均可" data-en="🏭 Retail &amp; Wholesale Welcome">🏭 零售批發均可</h5>
-                                <p data-zh="個人車主零售選購及業界（車廠、改裝店、車行）批發採購均歡迎，批發客戶可查詢優惠價格。" data-en="Both individual retail customers and trade buyers (workshops, accessory shops, car dealers) are welcome — trade buyers may enquire about wholesale pricing.">個人車主零售選購及業界（車廠、改裝店、車行）批發採購均歡迎，批發客戶可查詢優惠價格。</p>
+                                <h5 data-zh="💰 大幅節省維修成本" data-en="💰 Dramatically Lower Repair Costs">💰 大幅節省維修成本</h5>
+                                <p data-zh="拆車零件價格一般只需全新原廠零件的三至六成，讓您以最小的費用完成維修，節省大量金錢。" data-en="Used OEM parts typically cost just 30–60% of new OEM price — allowing you to complete repairs at minimum cost and save significantly.">拆車零件價格一般只需全新原廠零件的三至六成，讓您以最小的費用完成維修，節省大量金錢。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💡 專業產品建議" data-en="💡 Expert Product Advice">💡 專業產品建議</h5>
-                                <p data-zh="我們的專業人員對各類汽車用品有深入了解，為您提供最準確的選購建議，確保您買到最合適的產品。" data-en="Our knowledgeable staff have deep understanding of all auto accessory categories — providing accurate purchasing advice to ensure you get exactly the right product.">我們的專業人員對各類汽車用品有深入了解，為您提供最準確的選購建議，確保您買到最合適的產品。</p>
+                                <h5 data-zh="🔍 專業零件配對知識" data-en="🔍 Expert Parts Matching Knowledge">🔍 專業零件配對知識</h5>
+                                <p data-zh="多年行業經驗，對各車型零件型號、互換性及兼容性有深入了解，確保為您配對到最正確的零件。" data-en="Years of industry experience with deep knowledge of part numbers, cross-compatibility, and fitment across all vehicle models — ensuring we match you with exactly the right part.">多年行業經驗，對各車型零件型號、互換性及兼容性有深入了解，確保為您配對到最正確的零件。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="✅ 正品保證" data-en="✅ Genuine Products Guaranteed">✅ 正品保證</h5>
-                                <p data-zh="所有產品均為正品行貨，品質有保證，讓您安心選購，無需擔心假冒偽劣產品。" data-en="All products are genuine with quality assurance — shop with confidence without worrying about counterfeit goods.">所有產品均為正品行貨，品質有保證，讓您安心選購，無需擔心假冒偽劣產品。</p>
+                                <h5 data-zh="🏭 零售批發均歡迎" data-en="🏭 Retail &amp; Wholesale Welcome">🏭 零售批發均歡迎</h5>
+                                <p data-zh="個人車主零售查詢及車廠、維修廠批發採購均歡迎，業界客戶可查詢批量優惠。" data-en="Individual retail enquiries and workshop/trade wholesale purchases both welcome — trade clients may enquire about bulk pricing.">個人車主零售查詢及車廠、維修廠批發採購均歡迎，業界客戶可查詢批量優惠。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💰 價格合理具競爭力" data-en="💰 Competitive &amp; Fair Pricing">💰 價格合理具競爭力</h5>
-                                <p data-zh="提供具市場競爭力的價格，讓您以合理價格購買到優質的汽車用品，物超所值。" data-en="Competitive market pricing so you can get quality auto accessories at fair prices — excellent value for money.">提供具市場競爭力的價格，讓您以合理價格購買到優質的汽車用品，物超所值。</p>
+                                <h5 data-zh="📞 電話查詢快速配對" data-en="📞 Fast Parts Matching by Phone">📞 電話查詢快速配對</h5>
+                                <p data-zh="致電告知車型及所需零件，我們即時查詢庫存，快速為您確認是否有貨，節省您親臨的時間。" data-en="Call with your vehicle model and the parts you need — we'll check stock immediately and confirm availability, saving you an unnecessary trip.">致電告知車型及所需零件，我們即時查詢庫存，快速為您確認是否有貨，節省您親臨的時間。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="📍 葵涌工業區 · 方便到達" data-en="📍 Kwai Chung Industrial · Easy Access">📍 葵涌工業區 · 方便到達</h5>
-                                <p data-zh="公司位於葵涌光輝街45號，交通方便，附近有泊車設施，歡迎親臨選購。" data-en="Located at 45 Kwong Fai Circuit, Kwai Chung — convenient access with nearby parking, welcome to visit in person.">公司位於葵涌光輝街45號，交通方便，附近有泊車設施，歡迎親臨選購。</p>
+                                <h5 data-zh="♻️ 環保選擇" data-en="♻️ Eco-Friendly Choice">♻️ 環保選擇</h5>
+                                <p data-zh="選用拆車零件，讓仍然可用的原廠零件得到充分利用，減少資源浪費，為環保出一分力。" data-en="Choosing dismantled parts gives still-functional OEM parts a second life — reducing waste and making an eco-friendly choice for every repair.">選用拆車零件，讓仍然可用的原廠零件得到充分利用，減少資源浪費，為環保出一分力。</p>
                             </div>
                         </div>
                     </div>
@@ -436,12 +457,12 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="關於合眾佳信汽車用品有限公司" data-en="About Goldwill Mutual Auto Accessories Ltd.">關於合眾佳信汽車用品有限公司</h2>
-                            <p class="lead" data-zh="合眾佳信汽車用品有限公司（Goldwill Mutual Auto Accessories Ltd.）是葵涌光輝街一間專業的汽車用品供應商，多年來為香港個人車主及業界提供多元化、優質的汽車用品及配件採購服務。" data-en="Goldwill Mutual Auto Accessories Ltd. is a professional auto accessories supplier on Kwong Fai Circuit, Kwai Chung, providing diverse, quality auto accessory sourcing services to Hong Kong private car owners and the trade for many years.">
-                                合眾佳信汽車用品有限公司（Goldwill Mutual Auto Accessories Ltd.）是葵涌光輝街一間專業的汽車用品供應商，多年來為香港個人車主及業界提供多元化、優質的汽車用品及配件採購服務。
+                            <h2 data-zh="關於順恒拆車配件" data-en="About Shun Hang Auto Parts">關於順恒拆車配件</h2>
+                            <p class="lead" data-zh="順恒拆車配件是新界區一間專業的二手拆車零件供應商，多年來為香港的個人車主、車廠及維修師傅提供可靠、實惠的原廠拆落零件，在業界建立了良好的口碑。" data-en="Shun Hang Auto Parts is a professional used OEM parts supplier in the New Territories, building a strong reputation in the industry over many years by providing reliable and affordable genuine dismantled parts to private car owners, workshops, and mechanics throughout Hong Kong.">
+                                順恒拆車配件是新界區一間專業的二手拆車零件供應商，多年來為香港的個人車主、車廠及維修師傅提供可靠、實惠的原廠拆落零件，在業界建立了良好的口碑。
                             </p>
-                            <p data-zh="「合眾佳信」四字道出我們的核心信念 — 合力集眾，提供佳品，以信為本。我們致力與各大品牌保持緊密合作關係，確保客戶能以合理價格獲得最優質的汽車用品，無論是個人車主還是業界批發客戶，均能在合眾佳信找到所需的汽車用品解決方案。" data-en="The name Goldwill Mutual reflects our core beliefs — united strength, quality products, and integrity as our foundation. We maintain close partnerships with major brands to ensure customers can access the best quality auto accessories at fair prices. Whether you're a private car owner or a trade wholesale buyer, Goldwill Mutual has your auto accessory solution.">
-                                「合眾佳信」四字道出我們的核心信念 — 合力集眾，提供佳品，以信為本。我們致力與各大品牌保持緊密合作關係，確保客戶能以合理價格獲得最優質的汽車用品，無論是個人車主還是業界批發客戶，均能在合眾佳信找到所需的汽車用品解決方案。
+                            <p data-zh="「順恒」寓意順暢恆久，我們以這份精神，持續為客戶提供最可靠的拆車零件服務。我們深信，原廠拆落零件是提升維修性價比的最佳途徑，讓車主以合理費用完成維修，同時享有原廠品質的零件保障。這是我們多年來堅守的服務理念。" data-en="Shun Hang reflects smooth and enduring operations — with this spirit we continue to provide the most reliable dismantled parts service. We firmly believe used OEM parts are the best way to maximise repair value, allowing car owners to complete repairs at reasonable cost while enjoying the quality assurance of genuine factory parts. This has been our guiding service philosophy for many years.">
+                                「順恒」寓意順暢恆久，我們以這份精神，持續為客戶提供最可靠的拆車零件服務。我們深信，原廠拆落零件是提升維修性價比的最佳途徑，讓車主以合理費用完成維修，同時享有原廠品質的零件保障。這是我們多年來堅守的服務理念。
                             </p>
                         </div>
                     </div>
@@ -467,9 +488,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「喺合眾佳信買咗Blackvue前後記錄儀，係行貨，價錢比網上仲平，職員仲幫我解釋點安裝。服務態度好好，係我長期幫襯嘅汽車用品店！」" data-en="&ldquo;Bought a Blackvue front and rear dashcam from Goldwill Mutual — genuine stock, even cheaper than online, and the staff helped explain the installation. Great service attitude, my go-to auto accessories shop!&rdquo;">「喺合眾佳信買咗Blackvue前後記錄儀，係行貨，價錢比網上仲平，職員仲幫我解釋點安裝。服務態度好好，係我長期幫襯嘅汽車用品店！」</span>
+                                                <span class="h3" data-zh="「部Toyota波箱壞咗，全新原廠要成幾萬蚊，去順恒搵到拆車波箱，只需三分之一價錢，裝上去用到而家冇問題。慳咗好多錢！」" data-en="&ldquo;My Toyota gearbox failed — a new OEM would cost tens of thousands. Found a used gearbox at Shun Hang for a third of the price, fitted it and it's been running perfectly ever since. Saved a fortune!&rdquo;">「部Toyota波箱壞咗，全新原廠要成幾萬蚊，去順恒搵到拆車波箱，只需三分之一價錢，裝上去用到而家冇問題。慳咗好多錢！」</span>
                                                 <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
-                                                <span data-zh="私家車車主" data-en="Private Car Owner">私家車車主</span>
+                                                <span data-zh="Toyota Camry 車主" data-en="Toyota Camry Owner">Toyota Camry 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -479,9 +500,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「我地車廠成日喺合眾佳信入貨，貨品種類多，價格批發有優惠，供貨穩定，係我地信賴的汽車用品批發商！」" data-en="&ldquo;Our workshop regularly stocks up at Goldwill Mutual — wide product range, good wholesale pricing, stable supply. Our trusted auto accessories wholesaler!&rdquo;">「我地車廠成日喺合眾佳信入貨，貨品種類多，價格批發有優惠，供貨穩定，係我地信賴的汽車用品批發商！」</span>
-                                                <h5 data-zh="李老闆" data-en="Mr. Li">李老闆</h5>
-                                                <span data-zh="車廠負責人" data-en="Workshop Owner">車廠負責人</span>
+                                                <span class="h3" data-zh="「我地車廠成日向順恒入拆車零件，佢哋貨源穩定，對各車型零件熟悉，電話查詢好快有回覆，係我地信賴的業界合作伙伴！」" data-en="&ldquo;Our workshop regularly sources dismantled parts from Shun Hang — stable supply, great knowledge of all vehicle parts, and fast phone responses. Our trusted trade partner!&rdquo;">「我地車廠成日向順恒入拆車零件，佢哋貨源穩定，對各車型零件熟悉，電話查詢好快有回覆，係我地信賴的業界合作伙伴！」</span>
+                                                <h5 data-zh="李師傅" data-en="Mechanic Li">李師傅</h5>
+                                                <span data-zh="獨立維修廠師傅" data-en="Independent Workshop Mechanic">獨立維修廠師傅</span>
                                             </div>
                                         </div>
                                     </li>
@@ -491,9 +512,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「搵唔到某款Garmin配件，打電話去合眾佳信，職員好快就幫我搵到，仲幫我預留咗貨。專業有效率，強烈推薦！」" data-en="&ldquo;Couldn't find a specific Garmin accessory — called Goldwill Mutual and the staff quickly tracked it down and reserved it for me. Professional and efficient. Highly recommended!&rdquo;">「搵唔到某款Garmin配件，打電話去合眾佳信，職員好快就幫我搵到，仲幫我預留咗貨。專業有效率，強烈推薦！」</span>
-                                                <h5 data-zh="黃先生" data-en="Mr. Wong">黃先生</h5>
-                                                <span data-zh="SUV 車主" data-en="SUV Owner">SUV 車主</span>
+                                                <span class="h3" data-zh="「車撞爛咗個頭燈及翼子板，全新原廠成萬蚊。打電話去順恒，佢哋有現貨，品質好好，只係一小部分價錢，非常滿意！」" data-en="&ldquo;My headlight and fender were damaged in an accident — new OEM would be over ten thousand. Called Shun Hang, they had stock, excellent quality at a fraction of the price. Very satisfied!&rdquo;">「車撞爛咗個頭燈及翼子板，全新原廠成萬蚊。打電話去順恒，佢哋有現貨，品質好好，只係一小部分價錢，非常滿意！」</span>
+                                                <h5 data-zh="黃小姐" data-en="Ms. Wong">黃小姐</h5>
+                                                <span data-zh="Honda CR-V 車主" data-en="Honda CR-V Owner">Honda CR-V 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -505,19 +526,19 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#78350f,#d97706,#451a03,#78350f'>
+            <section class="text-center imagebg" data-gradient-bg='#1c1917,#292524,#0c0a09,#1c1917'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-zh="需要汽車用品或配件？立即聯絡合眾佳信！" data-en="Need auto accessories or parts? Contact Goldwill Mutual now!">需要汽車用品或配件？立即聯絡合眾佳信！</h2>
-                                <a href="tel:+85224289193"
-                                    class="btn type--uppercase"
-                                    style="background-color:#fde68a; border-color:#fde68a; color:#78350f;">
-                                    <span class="btn__text" data-zh="📞 立即致電 2428 9193" data-en="📞 Call Now 2428 9193">📞 立即致電 2428 9193</span>
+                                <h2 data-zh="需要拆車零件？立即致電順恒！" data-en="Need used OEM parts? Call Shun Hang now!">需要拆車零件？立即致電順恒！</h2>
+                                <p style="color:#fb923c; margin-bottom:20px;" data-zh="告知車型及所需零件，我們即時查詢庫存！" data-en="Tell us your vehicle model and the parts you need — we'll check stock right away!">告知車型及所需零件，我們即時查詢庫存！</p>
+                                <a href="tel:+85298303566"
+                                    class="btn type--uppercase btn--orange">
+                                    <span class="btn__text" data-zh="📞 立即致電 9830 3566" data-en="📞 Call Now 9830 3566">📞 立即致電 9830 3566</span>
                                 </a>
-                                <p class="type--fine-print">
-                                    <span data-zh="葵涌光輝街 · 多品牌汽車用品 · 零售批發均可 · 正品保證 · 價格合理" data-en="Kwong Fai Circuit, Kwai Chung · Multi-brand auto accessories · Retail &amp; wholesale · Genuine products · Competitive pricing">葵涌光輝街 · 多品牌汽車用品 · 零售批發均可 · 正品保證 · 價格合理</span>
+                                <p class="type--fine-print" style="margin-top:12px;">
+                                    <span data-zh="新界二手拆車零件 · 原廠品質 · 零售批發均可 · 價格實惠 · 業界歡迎查詢" data-en="New Territories Used OEM Parts · Genuine Quality · Retail &amp; Wholesale · Affordable Prices · Trade Enquiries Welcome">新界二手拆車零件 · 原廠品質 · 零售批發均可 · 價格實惠 · 業界歡迎查詢</span>
                                 </p>
                             </div>
                         </div>
@@ -530,36 +551,36 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="聯絡我們 / 公司位置" data-en="Contact Us / Company Location">聯絡我們 / 公司位置</h2>
-                            <p class="lead" data-zh="歡迎致電查詢產品及批發價格，或親臨本公司選購。" data-en="Call to enquire about products and wholesale pricing, or visit us in person." style="margin-bottom:24px;">
-                                歡迎致電查詢產品及批發價格，或親臨本公司選購。
+                            <h2 data-zh="聯絡我們" data-en="Contact Us">聯絡我們</h2>
+                            <p class="lead" data-zh="致電查詢是最快了解零件庫存的方法。告知我們您的車型、年份及所需零件，我們即時為您查詢。" data-en="Calling is the fastest way to check parts availability. Tell us your vehicle make, year, and the parts you need — we'll check immediately." style="margin-bottom:24px;">
+                                致電查詢是最快了解零件庫存的方法。告知我們您的車型、年份及所需零件，我們即時為您查詢。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-4 col-lg-3">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-zh="公司地址" data-en="Company Address">公司地址</h5>
+                                <h5 data-zh="地址" data-en="Address">地址</h5>
                                 <p>
-                                    葵涌光輝街45號<br/>
-                                    45 Kwong Fai Circuit<br/>
-                                    Kwai Chung, Hong Kong
+                                    香港新界<br/>
+                                    New Territories<br/>
+                                    Hong Kong
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="聯絡電話" data-en="Contact Number">聯絡電話</h5>
                                 <p>
-                                    <a href="tel:+85224289193" style="font-size:1.2em; font-weight:700; color:#d97706;">2428 9193</a><br/>
-                                    <span class="type--fine-print" data-zh="歡迎致電查詢產品及批發報價" data-en="Call to enquire about products and wholesale pricing">歡迎致電查詢產品及批發報價</span>
+                                    <a href="tel:+85298303566" style="font-size:1.3em; font-weight:700; color:#ea580c;">9830 3566</a><br/>
+                                    <span class="type--fine-print" data-zh="致電查詢零件庫存 · 告知車型及所需零件" data-en="Call to check parts availability · Provide vehicle make and parts needed">致電查詢零件庫存 · 告知車型及所需零件</span>
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="採購查詢" data-en="Purchasing Enquiries">採購查詢</h5>
-                                <p data-zh="零售及批發查詢均歡迎 · 可電話預約親臨選購 · 業界批發客戶請致電查詢優惠" data-en="Retail and wholesale enquiries welcome · Call to arrange a visit · Trade wholesale clients please call for pricing">
-                                    零售及批發查詢均歡迎 · 可電話預約親臨選購 · 業界批發客戶請致電查詢優惠
+                                <h5 data-zh="查詢須知" data-en="Enquiry Tips">查詢須知</h5>
+                                <p data-zh="致電時請準備：車型品牌、型號、年份及所需零件名稱或零件號碼，以便我們快速為您查詢庫存。" data-en="When calling, please have ready: vehicle brand, model, year, and the part name or part number — this allows us to check stock quickly for you.">
+                                    致電時請準備：車型品牌、型號、年份及所需零件名稱或零件號碼，以便我們快速為您查詢庫存。
                                 </p>
                                 <hr class="short" />
-                                <h5 data-zh="交通" data-en="Getting Here">交通</h5>
-                                <p data-zh="鄰近葵涌港鐵站 · 葵涌光輝街 · 附近有泊車設施" data-en="Near Kwai Chung MTR · Kwong Fai Circuit, Kwai Chung · Nearby parking available">
-                                    鄰近葵涌港鐵站 · 葵涌光輝街 · 附近有泊車設施
+                                <h5 data-zh="服務對象" data-en="Who We Serve">服務對象</h5>
+                                <p data-zh="個人車主 · 獨立車廠 · 維修師傅 · 車行 · 批發採購均歡迎" data-en="Private car owners · Independent workshops · Mechanics · Car dealers · Wholesale buyers all welcome">
+                                    個人車主 · 獨立車廠 · 維修師傅 · 車行 · 批發採購均歡迎
                                 </p>
                             </div>
                         </div>
@@ -568,7 +589,7 @@
                                 <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16372.658860920554!2d114.1144921871582!3d22.368226999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f89a9268b561%3A0x6798fb6cf64b5c52!2sGoldwill%20Mutual%20Auto%20Accessories%20Ltd.!5e1!3m2!1sen!2shk!4v1775340904956!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16372.658860920554!2d114.1144921871582!3d22.368226999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f77b1ee6185d%3A0xb8b6fe4912b170d3!2z6aCG5oGS5ouG6LuK6YWN5Lu2!5e1!3m2!1sen!2shk!4v1775340915322!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -588,8 +609,8 @@
                     <div class="row">
                         <div class="col-md-7">
                             <ul class="list-inline">
-                                <li><a href="#products"><span class="h6 type--uppercase" data-zh="產品系列" data-en="Products">產品系列</span></a></li>
-                                <li><a href="#brands"><span class="h6 type--uppercase" data-zh="品牌" data-en="Brands">品牌</span></a></li>
+                                <li><a href="#parts"><span class="h6 type--uppercase" data-zh="零件類別" data-en="Parts">零件類別</span></a></li>
+                                <li><a href="#vehicles"><span class="h6 type--uppercase" data-zh="適用車型" data-en="Vehicles">適用車型</span></a></li>
                                 <li><a href="#about"><span class="h6 type--uppercase" data-zh="關於" data-en="About">關於</span></a></li>
                                 <li><a href="#contact"><span class="h6 type--uppercase" data-zh="聯絡" data-en="Contact">聯絡</span></a></li>
                             </ul>
@@ -603,10 +624,10 @@
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> 合眾佳信汽車用品有限公司 Goldwill Mutual Auto Accessories Ltd. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 順恒拆車配件. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85224289193">2428 9193</a>
+                            <a class="type--fine-print" href="tel:+85298303566">9830 3566</a>
                         </div>
                     </div>
                 </div>
