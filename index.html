@@ -2,9 +2,9 @@
 <html lang="zh-Hant">
     <head>
         <meta charset="utf-8">
-        <title>文楓汽車服務 | 荃灣德士古道專業汽車服務</title>
+        <title>鍵濤汽車服務公司 | 荃灣專業汽車維修保養</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="文楓汽車服務 — 荃灣德士古道寶業大廈專業汽車維修保養服務。每日上午9時至下午5時30分。">
+        <meta name="description" content="鍵濤汽車服務公司 — 荃灣沙咀道專業汽車維修、保養及全面汽車服務。">
         <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/stack-interface.css" rel="stylesheet" type="text/css" media="all" />
         <link href="css/socicon.css" rel="stylesheet" type="text/css" media="all" />
@@ -34,9 +34,9 @@
                 white-space: nowrap;
                 text-transform: uppercase;
             }
-            /* Top info banner — warm slate teal, fresh and calm */
-            .info-bar {
-                background: #134e4a;
+            /* Top info banner */
+            .emergency-bar {
+                background: #1e3a5f;
                 color: #fff;
                 text-align: center;
                 padding: 10px 0;
@@ -44,12 +44,13 @@
                 font-weight: 600;
                 letter-spacing: 0.03em;
             }
-            .info-bar a {
-                color: #99f6e4;
+            .emergency-bar a {
+                color: #93c5fd;
                 text-decoration: underline;
             }
+            /* Service cards */
             .service-card {
-                border-left: 4px solid #0f766e;
+                border-left: 4px solid #2563eb;
                 padding-left: 16px;
                 margin-bottom: 24px;
                 text-align: left;
@@ -61,27 +62,12 @@
                 margin-bottom: 0;
                 font-size: 0.9em;
             }
-            .btn--teal {
-                background-color: #0f766e !important;
-                border-color: #0f766e !important;
-                color: #fff !important;
+            #team .feature .testimonial__image {
+                margin-bottom: 16px;
             }
-            .brand-strip {
-                display: flex;
-                flex-wrap: wrap;
+            #team .team-row {
                 justify-content: center;
-                gap: 12px;
-                margin-top: 24px;
-            }
-            .brand-tag {
-                background: #f0fdfa;
-                border: 1px solid #99f6e4;
-                border-radius: 4px;
-                padding: 8px 18px;
-                font-size: 0.85em;
-                font-weight: 600;
-                color: #134e4a;
-                letter-spacing: 0.03em;
+                gap: 40px;
             }
         </style>
     </head>
@@ -89,9 +75,9 @@
         <a id="start"></a>
 
         <!-- TOP INFO BAR -->
-        <div class="info-bar">
-            <span data-zh="🚗 文楓汽車服務 · 荃灣德士古道 · 每日9:00–17:30：" data-en="🚗 Man Fung Motor Services · Texaco Road, Tsuen Wan · Daily 9am–5:30pm: ">🚗 文楓汽車服務 · 荃灣德士古道 · 每日9:00–17:30：</span>
-            <a href="tel:+85291372025">9137 2025</a>
+        <div class="emergency-bar">
+            <span data-zh="🚗 荃灣沙咀道專業汽車服務：" data-en="🚗 Professional Auto Services on Sha Tsui Rd, Tsuen Wan: ">🚗 荃灣沙咀道專業汽車服務：</span>
+            <a href="tel:+85261515650">6151 5650</a>
         </div>
 
         <div class="nav-container">
@@ -100,9 +86,9 @@
                     <div class="row">
                         <div class="col-3 col-md-2">
                             <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                <img class="logo logo-dark" alt="文楓汽車服務" src="img/logo-dark.png" />
-                                <img class="logo logo-light" alt="文楓汽車服務" src="img/logo-light.png" />
-                                <span class="firm-name" data-zh="文楓汽車服務" data-en="Man Fung Motor">文楓汽車服務</span>
+                                <img class="logo logo-dark" alt="鍵濤汽車服務公司" src="img/logo-dark.png" />
+                                <img class="logo logo-light" alt="鍵濤汽車服務公司" src="img/logo-light.png" />
+                                <span class="firm-name" data-zh="鍵濤汽車服務" data-en="Kin To Auto">鍵濤汽車服務</span>
                             </a>
                         </div>
                         <div class="col-9 col-md-10 text-right">
@@ -120,9 +106,9 @@
                         <div class="col-lg-3 col-md-4 hidden-xs">
                             <div class="bar__module">
                                 <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
-                                    <img class="logo logo-dark" alt="文楓汽車服務" src="img/logo-dark.png" />
-                                    <img class="logo logo-light" alt="文楓汽車服務" src="img/logo-light.png" />
-                                    <span class="firm-name" data-zh="文楓汽車服務" data-en="Man Fung Motor">文楓汽車服務</span>
+                                    <img class="logo logo-dark" alt="鍵濤汽車服務公司" src="img/logo-dark.png" />
+                                    <img class="logo logo-light" alt="鍵濤汽車服務公司" src="img/logo-light.png" />
+                                    <span class="firm-name" data-zh="鍵濤汽車服務" data-en="Kin To Auto">鍵濤汽車服務</span>
                                 </a>
                             </div>
                         </div>
@@ -140,9 +126,10 @@
                                 <button id="lang-toggle" class="btn btn--sm type--uppercase" onclick="toggleLanguage()" style="margin-right:8px;">
                                     <span class="btn__text">EN</span>
                                 </button>
-                                <a href="tel:+85291372025"
-                                    class="btn btn--sm type--uppercase btn--teal">
-                                    <span class="btn__text" data-zh="📞 立即致電" data-en="📞 Call Now">📞 立即致電</span>
+                                <a href="tel:+85261515650"
+                                    class="btn btn--sm btn--primary type--uppercase"
+                                    style="background-color:#2563eb; border-color:#2563eb;">
+                                    <span class="btn__text" data-zh="🚗 立即致電" data-en="🚗 Call Now">🚗 立即致電</span>
                                 </a>
                             </div>
                         </div>
@@ -159,13 +146,14 @@
                     <div class="row justify-content-around">
                         <div class="col-md-6 text-center">
                             <div class="mt--2">
-                                <h1 data-zh="文楓汽車服務 · 荃灣專業維修保養" data-en="Man Fung Motor Services · Professional Repair &amp; Maintenance in Tsuen Wan">文楓汽車服務 · 荃灣專業維修保養</h1>
-                                <p class="lead" data-zh="文楓汽車服務，荃灣德士古道寶業大廈專業汽車維修保養服務。憑藉豐富的行業經驗及認真的服務態度，為荃灣區車主提供可靠、全面的汽車服務。每日上午9時至下午5時30分為您服務。" data-en="Man Fung Motor Services — professional car repair and maintenance at Po Yip Building, Texaco Road, Tsuen Wan. With extensive industry experience and a dedicated service attitude, providing reliable and comprehensive auto services to Tsuen Wan car owners. Open daily 9am to 5:30pm.">
-                                    文楓汽車服務，荃灣德士古道寶業大廈專業汽車維修保養服務。憑藉豐富的行業經驗及認真的服務態度，為荃灣區車主提供可靠、全面的汽車服務。每日上午9時至下午5時30分為您服務。
+                                <h1 data-zh="荃灣專業汽車維修保養服務" data-en="Professional Auto Repair &amp; Servicing in Tsuen Wan">荃灣專業汽車維修保養服務</h1>
+                                <p class="lead" data-zh="鍵濤汽車服務公司是荃灣沙咀道的專業汽車服務中心，為區內私家車主及商業車隊提供全面汽車維修、定期保養及電腦診斷服務。技術可靠，誠信透明，是您荃灣信賴的汽車服務夥伴。" data-en="Kin To Auto Service Co. is a professional auto service centre on Sha Tsui Road in Tsuen Wan, providing comprehensive car repair, routine maintenance, and computer diagnostics for private car owners and commercial fleets in the district. Reliable workmanship and honest service — your trusted auto partner in Tsuen Wan.">
+                                    鍵濤汽車服務公司是荃灣沙咀道的專業汽車服務中心，為區內私家車主及商業車隊提供全面汽車維修、定期保養及電腦診斷服務。技術可靠，誠信透明，是您荃灣信賴的汽車服務夥伴。
                                 </p>
-                                <a href="tel:+85291372025"
-                                    class="btn type--uppercase btn--teal">
-                                    <span class="btn__text" data-zh="📞 立即致電預約" data-en="📞 Call to Book">📞 立即致電預約</span>
+                                <a href="tel:+85261515650"
+                                    class="btn btn--primary type--uppercase"
+                                    style="background-color:#2563eb; border-color:#2563eb;">
+                                    <span class="btn__text" data-zh="🚗 立即致電預約" data-en="🚗 Call to Book Now">🚗 立即致電預約</span>
                                 </a>
                                 <span class="block type--fine-print">
                                     <span data-zh="或" data-en="or">或</span>
@@ -174,7 +162,7 @@
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-5">
-                            <img alt="文楓汽車服務" src="img/device-3.png" />
+                            <img alt="鍵濤汽車服務公司" src="img/device-3.png" />
                         </div>
                     </div>
                 </div>
@@ -186,9 +174,9 @@
                     <div class="row">
                         <div class="col-md-12 text-center">
                             <span class="block--xs type--fine-print"
-                                data-zh="荃灣德士古道寶業大廈 · 專業汽車維修保養 · 技術精湛 · 收費透明合理 · 各類車型適用 · 每日9:00–17:30"
-                                data-en="Po Yip Building, Texaco Road, Tsuen Wan · Professional Auto Repair &amp; Maintenance · Skilled Technicians · Transparent Pricing · All Vehicle Types · Daily 9am–5:30pm">
-                                荃灣德士古道寶業大廈 · 專業汽車維修保養 · 技術精湛 · 收費透明合理 · 各類車型適用 · 每日9:00–17:30
+                                data-zh="荃灣沙咀道 · 汽車維修 · 定期保養 · 電腦診斷 · 驗車準備 · 各類車型 · 技術可靠 · 誠信透明"
+                                data-en="Sha Tsui Rd, Tsuen Wan · Car Repair · Routine Servicing · Computer Diagnostics · Pre-inspection · All Vehicle Types · Reliable · Honest &amp; Transparent">
+                                荃灣沙咀道 · 汽車維修 · 定期保養 · 電腦診斷 · 驗車準備 · 各類車型 · 技術可靠 · 誠信透明
                             </span>
                         </div>
                     </div>
@@ -200,9 +188,9 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="數字見真章" data-en="Numbers That Speak for Themselves">數字見真章</h2>
-                            <p class="lead" data-zh="文楓汽車服務以豐富的行業經驗、全面的維修技術及誠信的服務態度，成為荃灣區車主信賴的專業汽車服務商。" data-en="Man Fung Motor Services earns the trust of Tsuen Wan car owners through extensive industry experience, comprehensive repair skills, and an honest service attitude.">
-                                文楓汽車服務以豐富的行業經驗、全面的維修技術及誠信的服務態度，成為荃灣區車主信賴的專業汽車服務商。
+                            <h2 data-zh="數字見真章" data-en="Numbers that speak for themselves">數字見真章</h2>
+                            <p class="lead" data-zh="多年行業經驗，數以千計滿意客戶，以可靠技術及誠信服務守護您的行車安全。" data-en="Years of industry experience, thousands of satisfied customers — reliable expertise and honest service keeping you safe on the road.">
+                                多年行業經驗，數以千計滿意客戶，以可靠技術及誠信服務守護您的行車安全。
                             </p>
                         </div>
                     </div>
@@ -210,29 +198,29 @@
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">多年</h2>
-                                <h5 data-zh="行業經驗" data-en="Industry Experience">行業經驗</h5>
-                                <p data-zh="多年汽車服務行業經驗，技術精湛，各類車型均有豐富維修保養能力。" data-en="Years of auto service industry experience with skilled craftsmanship and comprehensive capability across all vehicle types.">多年汽車服務行業經驗，技術精湛，各類車型均有豐富維修保養能力。</p>
+                                <h5 data-zh="豐富行業經驗" data-en="Years of Experience">豐富行業經驗</h5>
+                                <p data-zh="深厚的汽車服務根基，熟悉各類車型的維修保養需求。" data-en="A solid foundation in auto services with thorough knowledge of maintenance needs across all vehicle types.">深厚的汽車服務根基，熟悉各類車型的維修保養需求。</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="feature feature--bordered text-center">
+                                <h2 class="color--primary">1000+</h2>
+                                <h5 data-zh="服務客戶" data-en="Clients Served">服務客戶</h5>
+                                <p data-zh="私家車、SUV、七人車及商用車均有豐富處理經驗。" data-en="Extensive experience with private cars, SUVs, MPVs, and commercial vehicles.">私家車、SUV、七人車及商用車均有豐富處理經驗。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
                                 <h2 class="color--primary">全面</h2>
                                 <h5 data-zh="一站式服務" data-en="One-Stop Services">一站式服務</h5>
-                                <p data-zh="由例行保養到引擎維修，提供全面的汽車服務，一站式解決您的愛車需要。" data-en="From routine servicing to engine repairs — comprehensive auto services under one roof for all your vehicle's needs.">由例行保養到引擎維修，提供全面的汽車服務，一站式解決您的愛車需要。</p>
+                                <p data-zh="維修、保養、診斷、驗車一站式處理，省時方便。" data-en="Repair, servicing, diagnostics, and inspection prep — all handled under one roof.">維修、保養、診斷、驗車一站式處理，省時方便。</p>
                             </div>
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">1000+</h2>
-                                <h5 data-zh="服務車輛" data-en="Vehicles Serviced">服務車輛</h5>
-                                <p data-zh="累積逾千宗維修保養記錄，各類車型均有豐富的處理經驗。" data-en="Over a thousand maintenance and repair records across all vehicle types.">累積逾千宗維修保養記錄，各類車型均有豐富的處理經驗。</p>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-sm-6">
-                            <div class="feature feature--bordered text-center">
-                                <h2 class="color--primary">公道</h2>
-                                <h5 data-zh="收費透明合理" data-en="Fair &amp; Transparent">收費透明合理</h5>
-                                <p data-zh="服務前清楚報價，工時及零件費用分開計算，絕無隱藏收費。" data-en="Clear quotes before any service, labour and parts calculated separately — no hidden charges.">服務前清楚報價，工時及零件費用分開計算，絕無隱藏收費。</p>
+                                <h2 class="color--primary">可靠</h2>
+                                <h5 data-zh="技術與誠信" data-en="Expertise &amp; Integrity">技術與誠信</h5>
+                                <p data-zh="採用優質零件，以誠信透明的服務態度贏得每位客戶信任。" data-en="Quality parts and honest, transparent service to earn the trust of every customer.">採用優質零件，以誠信透明的服務態度贏得每位客戶信任。</p>
                             </div>
                         </div>
                     </div>
@@ -245,8 +233,8 @@
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
                             <h2 data-zh="我們的服務" data-en="Our Services">我們的服務</h2>
-                            <p class="lead" data-zh="文楓汽車服務為荃灣及周邊地區車主提供全面的汽車維修保養服務，由日常保養到各類故障維修，均以專業技術及認真負責的態度，確保每一位客戶的愛車得到最妥善的照顧。" data-en="Man Fung Motor Services provides comprehensive car repair and maintenance services for Tsuen Wan and surrounding area car owners — from routine maintenance to all types of repairs, all handled with professional skill and a responsible attitude to ensure every customer's vehicle receives the best care.">
-                                文楓汽車服務為荃灣及周邊地區車主提供全面的汽車維修保養服務，由日常保養到各類故障維修，均以專業技術及認真負責的態度，確保每一位客戶的愛車得到最妥善的照顧。
+                            <p class="lead" data-zh="無論是突發故障、定期保養還是驗車準備，鍵濤汽車服務均以可靠技術及誠信態度，為您的愛車提供全面妥善的照顧。" data-en="Whether it's an unexpected fault, routine servicing, or pre-inspection preparation — Kin To Auto Service provides comprehensive and reliable care for your vehicle with honest, professional service every time.">
+                                無論是突發故障、定期保養還是驗車準備，鍵濤汽車服務均以可靠技術及誠信態度，為您的愛車提供全面妥善的照顧。
                             </p>
                         </div>
                     </div>
@@ -255,51 +243,24 @@
                     <ul class="tabs tabs--spaced">
                         <li class="active">
                             <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Wrench"></i>
-                                <span class="h5" data-zh="定期保養" data-en="Routine Servicing">定期保養</span>
+                                <i class="icon icon--sm block icon-Car"></i>
+                                <span class="h5" data-zh="汽車維修" data-en="Car Repair">汽車維修</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container switchable switchable--switch">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="定期保養服務" src="img/device-6.png" />
+                                            <img alt="汽車維修服務" src="img/device-6.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="定期保養服務" data-en="Routine Maintenance Service">定期保養服務</h3>
-                                                <p class="lead" data-zh="定期保養是保障行車安全及延長車輛壽命的最有效方法。文楓汽車服務按廠方標準為您的愛車進行全面系統性的保養，確保各系統均正常運作。" data-en="Regular maintenance is the most effective way to ensure driving safety and extend vehicle life. Man Fung Motor Services services your vehicle to manufacturer standards with a comprehensive systematic service, ensuring all systems function correctly.">
-                                                    定期保養是保障行車安全及延長車輛壽命的最有效方法。文楓汽車服務按廠方標準為您的愛車進行全面系統性的保養，確保各系統均正常運作。
+                                                <h3 data-zh="全面汽車維修服務" data-en="Comprehensive Car Repair Services">全面汽車維修服務</h3>
+                                                <p class="lead" data-zh="引擎異響、警告燈、煞車問題或車輛性能下降？鍵濤汽車服務的技師憑多年豐富經驗及專業設備，精準診斷問題根源，高效維修，讓您安心駕駛。" data-en="Engine noise, warning lights, brake issues, or reduced performance? Kin To Auto's technicians use years of experience and professional equipment to accurately diagnose and efficiently repair — so you can drive with confidence.">
+                                                    引擎異響、警告燈、煞車問題或車輛性能下降？鍵濤汽車服務的技師憑多年豐富經驗及專業設備，精準診斷問題根源，高效維修，讓您安心駕駛。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：更換機油及機油格、空氣格、各類液體檢查及補充、火咀、電池狀況測試、煞車系統檢查及整體車況評估報告。" data-en="Services include: engine oil and filter, air filter, all fluid checks and top-ups, spark plugs, battery condition test, brake system inspection, and full vehicle condition assessment report.">
-                                                    服務包括：更換機油及機油格、空氣格、各類液體檢查及補充、火咀、電池狀況測試、煞車系統檢查及整體車況評估報告。
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="tab__title text-center">
-                                <i class="icon icon--sm block icon-Car"></i>
-                                <span class="h5" data-zh="引擎及機械" data-en="Engine &amp; Mechanical">引擎及機械</span>
-                            </div>
-                            <div class="tab__content">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-md-7">
-                                            <img alt="引擎及機械維修" src="img/device-2.png" />
-                                        </div>
-                                        <div class="col-md-5 col-lg-4">
-                                            <div class="mt--1">
-                                                <h3 data-zh="引擎及機械維修" data-en="Engine &amp; Mechanical Repair">引擎及機械維修</h3>
-                                                <p class="lead" data-zh="引擎異響、警示燈亮起、行車無力？文楓汽車服務的技師以電腦診斷配合豐富的實戰經驗，快速準確找出問題根源，提供最有效的維修方案。" data-en="Engine noises, warning lights, lack of power? Man Fung's technicians combine computer diagnostics with extensive hands-on experience to quickly and accurately identify root causes and provide the most effective repair solutions.">
-                                                    引擎異響、警示燈亮起、行車無力？文楓汽車服務的技師以電腦診斷配合豐富的實戰經驗，快速準確找出問題根源，提供最有效的維修方案。
-                                                </p>
-                                                <hr class="short" />
-                                                <p data-zh="服務包括：引擎電腦診斷及維修、時波帶及水泵更換、懸掛系統維修、煞車系統全面檢查及更換、傳動系統維修及電子系統故障排查。" data-en="Services include: engine computer diagnostics and repair, timing belt and water pump replacement, suspension system repair, comprehensive brake system inspection and replacement, drivetrain repair, and electronic fault diagnosis.">
-                                                    服務包括：引擎電腦診斷及維修、時波帶及水泵更換、懸掛系統維修、煞車系統全面檢查及更換、傳動系統維修及電子系統故障排查。
+                                                <p data-zh="服務包括：引擎維修、煞車系統、電子系統診斷、底盤及懸掛、冷氣及電器系統維修。" data-en="Services include engine repair, brake system, electronic diagnostics, chassis and suspension, air conditioning, and electrical system repair.">
+                                                    服務包括：引擎維修、煞車系統、電子系統診斷、底盤及懸掛、冷氣及電器系統維修。
                                                 </p>
                                             </div>
                                         </div>
@@ -310,23 +271,50 @@
                         <li>
                             <div class="tab__title text-center">
                                 <i class="icon icon--sm block icon-Target-Market"></i>
-                                <span class="h5" data-zh="其他服務" data-en="Other Services">其他服務</span>
+                                <span class="h5" data-zh="定期保養" data-en="Regular Servicing">定期保養</span>
                             </div>
                             <div class="tab__content">
                                 <div class="container">
                                     <div class="row">
                                         <div class="col-md-7">
-                                            <img alt="其他汽車服務" src="img/device-2.png" />
+                                            <img alt="定期保養" src="img/device-2.png" />
                                         </div>
                                         <div class="col-md-5 col-lg-4">
                                             <div class="mt--1">
-                                                <h3 data-zh="其他汽車服務" data-en="Other Auto Services">其他汽車服務</h3>
-                                                <p class="lead" data-zh="除保養及引擎維修外，文楓汽車服務亦提供各類汽車相關服務，一站式滿足您愛車的各類需要。" data-en="Beyond maintenance and engine repair, Man Fung Motor Services also offers a range of other auto services — one-stop to meet all your vehicle's needs.">
-                                                    除保養及引擎維修外，文楓汽車服務亦提供各類汽車相關服務，一站式滿足您愛車的各類需要。
+                                                <h3 data-zh="專業定期保養服務" data-en="Professional Regular Servicing">專業定期保養服務</h3>
+                                                <p class="lead" data-zh="定期保養是維持車輛最佳性能、延長車齡的關鍵。鍵濤按廠方保養規程，採用優質機油及消耗品，確保每次保養後您的愛車狀態如新。" data-en="Regular servicing is key to maintaining your vehicle's performance and extending its lifespan. Kin To follows manufacturer service schedules using quality oils and consumables, ensuring your car leaves in top condition every time.">
+                                                    定期保養是維持車輛最佳性能、延長車齡的關鍵。鍵濤按廠方保養規程，採用優質機油及消耗品，確保每次保養後您的愛車狀態如新。
                                                 </p>
                                                 <hr class="short" />
-                                                <p data-zh="服務包括：輪胎更換及平衡、四輪定位、電池更換、冷氣系統檢查及補充雪種、車燈更換及其他一般汽車保養維修項目。" data-en="Services include: tyre replacement and balancing, wheel alignment, battery replacement, AC system inspection and refrigerant recharge, lighting replacement, and other general auto maintenance and repair items.">
-                                                    服務包括：輪胎更換及平衡、四輪定位、電池更換、冷氣系統檢查及補充雪種、車燈更換及其他一般汽車保養維修項目。
+                                                <p data-zh="服務包括：換機油及濾芯、空氣及冷氣濾芯、火花塞、煞車油、防凍液及全車安全檢查。" data-en="Services include oil and filter change, air and cabin filters, spark plugs, brake fluid, coolant, and a full vehicle safety check.">
+                                                    服務包括：換機油及濾芯、空氣及冷氣濾芯、火花塞、煞車油、防凍液及全車安全檢查。
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="tab__title text-center">
+                                <i class="icon icon--sm block icon-Wrench"></i>
+                                <span class="h5" data-zh="電腦診斷及驗車" data-en="Diagnostics &amp; Inspection">電腦診斷及驗車</span>
+                            </div>
+                            <div class="tab__content">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-7">
+                                            <img alt="電腦診斷及驗車準備" src="img/device-2.png" />
+                                        </div>
+                                        <div class="col-md-5 col-lg-4">
+                                            <div class="mt--1">
+                                                <h3 data-zh="電腦診斷及驗車準備" data-en="Computer Diagnostics &amp; Pre-Inspection Prep">電腦診斷及驗車準備</h3>
+                                                <p class="lead" data-zh="儀表板出現警告燈或需要準備驗車？鍵濤以專業診斷設備精準讀取各品牌故障碼，配合全面驗車前檢查，讓您有備無患，順利通過驗車。" data-en="Warning lights showing or need to prepare for your vehicle inspection? Kin To uses professional diagnostic equipment to accurately read fault codes across all brands, combined with a thorough pre-inspection check — so you're fully prepared to pass.">
+                                                    儀表板出現警告燈或需要準備驗車？鍵濤以專業診斷設備精準讀取各品牌故障碼，配合全面驗車前檢查，讓您有備無患，順利通過驗車。
+                                                </p>
+                                                <hr class="short" />
+                                                <p data-zh="服務包括：OBD 電腦診斷、故障碼讀取及清除、驗車前全車檢查、燈光、煞車及排放測試準備。" data-en="Services include OBD computer diagnostics, fault code reading and clearing, full pre-inspection check, lighting, brakes, and emissions test preparation.">
+                                                    服務包括：OBD 電腦診斷、故障碼讀取及清除、驗車前全車檢查、燈光、煞車及排放測試準備。
                                                 </p>
                                             </div>
                                         </div>
@@ -343,39 +331,39 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="為何選擇文楓汽車服務" data-en="Why Choose Man Fung Motor Services">為何選擇文楓汽車服務</h2>
-                            <p class="lead" data-zh="「文楓」以「文」的沉穩細緻與「楓」的堅韌活力，代表我們對汽車服務的一貫承諾 — 穩健、可靠、充滿活力。" data-en="Man Fung combines the steady precision of 'Man' with the resilient vitality of 'Fung' — representing our consistent commitment to auto service: solid, reliable, and full of energy.">
-                                「文楓」以「文」的沉穩細緻與「楓」的堅韌活力，代表我們對汽車服務的一貫承諾 — 穩健、可靠、充滿活力。
+                            <h2 data-zh="為何選擇鍵濤汽車服務" data-en="Why Choose Kin To Auto Service">為何選擇鍵濤汽車服務</h2>
+                            <p class="lead" data-zh="您的愛車值得交給一間技術可靠、誠信透明、服務全面的汽車服務商。" data-en="Your vehicle deserves a service provider that is technically reliable, honest, and comprehensive.">
+                                您的愛車值得交給一間技術可靠、誠信透明、服務全面的汽車服務商。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🔧 技術精湛的維修技師" data-en="🔧 Skilled Repair Technicians">🔧 技術精湛的維修技師</h5>
-                                <p data-zh="經驗豐富的技師，熟悉各類日系、歐系及韓系車型，準確診斷，高效完成每一宗維修。" data-en="Experienced technicians familiar with Japanese, European, and Korean vehicles — accurate diagnosis and efficient completion of every repair.">經驗豐富的技師，熟悉各類日系、歐系及韓系車型，準確診斷，高效完成每一宗維修。</p>
+                                <h5 data-zh="🔧 豐富維修經驗" data-en="🔧 Extensive Repair Experience">🔧 豐富維修經驗</h5>
+                                <p data-zh="多年汽車維修服務經驗，熟悉各款日系、歐系及本地車型，診斷準確，維修一次到位。" data-en="Years of car repair experience, familiar with Japanese, European, and local vehicle models — accurate diagnosis and first-time fixes.">多年汽車維修服務經驗，熟悉各款日系、歐系及本地車型，診斷準確，維修一次到位。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="💰 收費透明公道" data-en="💰 Transparent &amp; Fair Pricing">💰 收費透明公道</h5>
-                                <p data-zh="維修前清楚報價，工時及零件費用分開計算，讓您清楚了解每一分錢的去向，絕無隱藏收費。" data-en="Clear quotes before any work, labour and parts calculated separately — you'll know exactly where every dollar goes, with no hidden charges.">維修前清楚報價，工時及零件費用分開計算，讓您清楚了解每一分錢的去向，絕無隱藏收費。</p>
+                                <h5 data-zh="💰 誠信透明報價" data-en="💰 Honest &amp; Transparent Pricing">💰 誠信透明報價</h5>
+                                <p data-zh="維修保養前清楚報價，詳細解釋維修項目及原因，絕無隱藏收費，讓您完全放心。" data-en="Clear quotes before any work begins, with a full explanation of every item — no hidden charges for complete peace of mind.">維修保養前清楚報價，詳細解釋維修項目及原因，絕無隱藏收費，讓您完全放心。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🔍 準確電腦診斷" data-en="🔍 Accurate Computer Diagnostics">🔍 準確電腦診斷</h5>
-                                <p data-zh="配備專業電腦診斷儀器，快速準確識別故障根源，避免誤診及不必要的維修費用。" data-en="Professional diagnostic equipment for fast and accurate fault identification — avoiding misdiagnosis and unnecessary repair costs.">配備專業電腦診斷儀器，快速準確識別故障根源，避免誤診及不必要的維修費用。</p>
+                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
+                                <p data-zh="私家車、SUV、七人車、電動車及商用車，各類車型均可一站式處理。" data-en="Private cars, SUVs, MPVs, electric vehicles, and commercial vehicles — all handled to the same professional standard.">私家車、SUV、七人車、電動車及商用車，各類車型均可一站式處理。</p>
                             </div>
                         </div>
                         <div class="col-md-5 col-lg-4">
                             <div class="service-card">
-                                <h5 data-zh="🛡️ 優質零件保障" data-en="🛡️ Quality Parts Assurance">🛡️ 優質零件保障</h5>
-                                <p data-zh="使用原廠或優質認可副廠零件，確保每一宗維修的質量，讓您放心駕駛。" data-en="Using OEM or quality approved aftermarket parts to ensure the quality of every repair — confident driving after every service.">使用原廠或優質認可副廠零件，確保每一宗維修的質量，讓您放心駕駛。</p>
+                                <h5 data-zh="💻 電腦診斷設備" data-en="💻 Computer Diagnostic Equipment">💻 電腦診斷設備</h5>
+                                <p data-zh="配備專業電腦診斷設備，精準讀取各品牌車型故障碼，準確定位問題，避免不必要的零件更換。" data-en="Professional computer diagnostic tools to accurately read fault codes across all brands — pinpointing the exact problem and avoiding unnecessary parts replacement.">配備專業電腦診斷設備，精準讀取各品牌車型故障碼，準確定位問題，避免不必要的零件更換。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="🚗 各類車型適用" data-en="🚗 All Vehicle Types">🚗 各類車型適用</h5>
-                                <p data-zh="私家車、SUV、七人車均有豐富的維修保養經驗，歡迎致電查詢您的車型。" data-en="Extensive maintenance and repair experience with private cars, SUVs, and MPVs — call to confirm your vehicle model.">私家車、SUV、七人車均有豐富的維修保養經驗，歡迎致電查詢您的車型。</p>
+                                <h5 data-zh="✅ 優質零件選用" data-en="✅ Quality Parts Used">✅ 優質零件選用</h5>
+                                <p data-zh="採用優質可靠零件，確保維修後耐用可靠，保障您的行車安全及車輛長期性能。" data-en="We use quality, reliable parts to ensure durable repairs — protecting your safety and long-term vehicle performance.">採用優質可靠零件，確保維修後耐用可靠，保障您的行車安全及車輛長期性能。</p>
                             </div>
                             <div class="service-card">
-                                <h5 data-zh="📍 寶業大廈 · 荃灣德士古道" data-en="📍 Po Yip Building · Texaco Road">📍 寶業大廈 · 荃灣德士古道</h5>
-                                <p data-zh="車廠位於荃灣德士古道62-70號寶業大廈地下19號舖，車輛可直接到達，附近有充足泊車位。" data-en="Located at Shop 19, G/F, Po Yip Building, 62-70 Texaco Road, Tsuen Wan — vehicles drive directly to the shop with ample nearby parking.">車廠位於荃灣德士古道62-70號寶業大廈地下19號舖，車輛可直接到達，附近有充足泊車位。</p>
+                                <h5 data-zh="📍 荃灣沙咀道便捷位置" data-en="📍 Convenient Location on Sha Tsui Rd">📍 荃灣沙咀道便捷位置</h5>
+                                <p data-zh="服務中心位於荃灣沙咀道364-366號邦成工業大廈7樓，鄰近荃灣市中心，交通方便。" data-en="Located at 7/F, Bonsun Industrial Building, 364-366 Sha Tsui Road, Tsuen Wan — near the town centre with convenient access.">服務中心位於荃灣沙咀道364-366號邦成工業大廈7樓，鄰近荃灣市中心，交通方便。</p>
                             </div>
                         </div>
                     </div>
@@ -387,49 +375,20 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="關於文楓汽車服務" data-en="About Man Fung Motor Services">關於文楓汽車服務</h2>
-                            <p class="lead" data-zh="文楓汽車服務是荃灣德士古道一間深受車主信賴的專業汽車服務商，多年來以精湛的技術、誠信的服務態度及合理的收費，在荃灣區建立了良好的口碑。" data-en="Man Fung Motor Services is a trusted professional auto service provider on Texaco Road, Tsuen Wan, building a strong reputation in the district over many years through skilled craftsmanship, honest service, and fair pricing.">
-                                文楓汽車服務是荃灣德士古道一間深受車主信賴的專業汽車服務商，多年來以精湛的技術、誠信的服務態度及合理的收費，在荃灣區建立了良好的口碑。
+                            <h2 data-zh="關於鍵濤汽車服務公司" data-en="About Kin To Auto Service Co.">關於鍵濤汽車服務公司</h2>
+                            <p class="lead" data-zh="鍵濤汽車服務公司是荃灣沙咀道的專業汽車服務中心，多年來為區內私家車主及商業車隊提供全面可靠的汽車維修、保養及診斷服務。" data-en="Kin To Auto Service Co. is a professional auto service centre on Sha Tsui Road in Tsuen Wan, providing comprehensive and reliable car repair, maintenance, and diagnostic services to private car owners and commercial fleets in the district for many years.">
+                                鍵濤汽車服務公司是荃灣沙咀道的專業汽車服務中心，多年來為區內私家車主及商業車隊提供全面可靠的汽車維修、保養及診斷服務。
                             </p>
-                            <p data-zh="我們的服務理念簡單而清晰：以最誠實的態度告訴您愛車的問題所在，以最準確的技術修好問題，以最合理的價格收取費用。多年來，這份簡單的承諾讓我們贏得了眾多忠實客戶，他們選擇將愛車一次又一次地交託給文楓汽車服務。" data-en="Our service philosophy is simple and clear: honestly explain your vehicle's issues, fix them with the most accurate technique, and charge the most reasonable fee. Over the years, this simple commitment has earned us many loyal customers who choose to entrust their vehicles to Man Fung Motor Services time and again.">
-                                我們的服務理念簡單而清晰：以最誠實的態度告訴您愛車的問題所在，以最準確的技術修好問題，以最合理的價格收取費用。多年來，這份簡單的承諾讓我們贏得了眾多忠實客戶，他們選擇將愛車一次又一次地交託給文楓汽車服務。
+                            <p data-zh="「鍵濤」寓意穩健而充沛的服務力量：鍵，代表可靠堅固的技術根基；濤，代表源源不絕的服務熱忱。我們承諾以穩健的技術及充沛的熱忱，為每一位客戶提供最可靠的汽車服務，讓您每次上路都安心放心。" data-en="Kin To combines solidity with energy: Kin represents a reliable, solid technical foundation; To represents the endless flow of service passion. We commit to steady expertise and unwavering enthusiasm to deliver the most dependable auto service to every customer — so you drive with confidence every time.">
+                                「鍵濤」寓意穩健而充沛的服務力量：鍵，代表可靠堅固的技術根基；濤，代表源源不絕的服務熱忱。我們承諾以穩健的技術及充沛的熱忱，為每一位客戶提供最可靠的汽車服務，讓您每次上路都安心放心。
                             </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- VEHICLES WE SERVICE -->
-            <section class="text-center bg--secondary">
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-md-10 col-lg-8">
-                            <h2 data-zh="適用車型" data-en="Vehicles We Service">適用車型</h2>
-                            <p class="lead" data-zh="我們服務各類日系、歐系及韓系車型，歡迎致電確認您的車型是否適用。" data-en="We service a wide range of Japanese, European, and Korean vehicles — call to confirm your model.">
-                                我們服務各類日系、歐系及韓系車型，歡迎致電確認您的車型是否適用。
-                            </p>
-                            <div class="brand-strip">
-                                <span class="brand-tag">Toyota</span>
-                                <span class="brand-tag">Honda</span>
-                                <span class="brand-tag">Nissan</span>
-                                <span class="brand-tag">Mazda</span>
-                                <span class="brand-tag">Mitsubishi</span>
-                                <span class="brand-tag">Subaru</span>
-                                <span class="brand-tag">Lexus</span>
-                                <span class="brand-tag">BMW</span>
-                                <span class="brand-tag">Mercedes-Benz</span>
-                                <span class="brand-tag">Volkswagen</span>
-                                <span class="brand-tag">Audi</span>
-                                <span class="brand-tag">Hyundai</span>
-                            </div>
-                            <p class="type--fine-print" style="margin-top:16px;" data-zh="* 如有其他車型查詢，歡迎致電了解。" data-en="* For other vehicle makes, please call to enquire.">* 如有其他車型查詢，歡迎致電了解。</p>
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- TESTIMONIALS -->
-            <section id="testimonials">
+            <section id="testimonials" class="bg--secondary">
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
@@ -447,9 +406,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-1.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「文楓係荃灣區我見過最誠實嘅車廠。師傅唔會亂up嘢，有問題就解釋清楚，報價合理，修好之後完全冇問題。係我長期幫襯嘅車廠！」" data-en="&ldquo;Man Fung is the most honest workshop I've encountered in Tsuen Wan. The technician never upsells unnecessarily — explains problems clearly, quotes fairly, and after the repair there are no issues. My regular workshop!&rdquo;">「文楓係荃灣區我見過最誠實嘅車廠。師傅唔會亂up嘢，有問題就解釋清楚，報價合理，修好之後完全冇問題。係我長期幫襯嘅車廠！」</span>
+                                                <span class="h3" data-zh="「鍵濤係我荃灣嘅長期車廠，師傅技術好，解釋清楚，收費合理透明，從來唔會亂加項目，係我最信任嘅車廠！」" data-en="&ldquo;Kin To has been my regular garage in Tsuen Wan for years — skilled technicians, clear explanations, fair and transparent pricing, never adds unnecessary work. My most trusted garage!&rdquo;">「鍵濤係我荃灣嘅長期車廠，師傅技術好，解釋清楚，收費合理透明，從來唔會亂加項目，係我最信任嘅車廠！」</span>
                                                 <h5 data-zh="陳先生" data-en="Mr. Chan">陳先生</h5>
-                                                <span data-zh="Toyota Vios 車主" data-en="Toyota Vios Owner">Toyota Vios 車主</span>
+                                                <span data-zh="私家車車主" data-en="Private Car Owner">私家車車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -459,9 +418,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-4.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「每次去文楓做保養，師傅都好細心幫我檢查，仲主動報告車輛狀況。服務態度好，收費透明，係我信賴的荃灣車廠！」" data-en="&ldquo;Every time I go to Man Fung for servicing, the technician carefully inspects everything and proactively reports the vehicle's condition. Great service attitude and transparent pricing — my trusted Tsuen Wan workshop!&rdquo;">「每次去文楓做保養，師傅都好細心幫我檢查，仲主動報告車輛狀況。服務態度好，收費透明，係我信賴的荃灣車廠！」</span>
-                                                <h5 data-zh="林小姐" data-en="Ms. Lam">林小姐</h5>
-                                                <span data-zh="Honda Jazz 車主" data-en="Honda Jazz Owner">Honda Jazz 車主</span>
+                                                <span class="h3" data-zh="「警告燈亮起好擔心，去鍵濤電腦診斷即刻搵出原因，報價清楚，即日修好，效率高，師傅態度好好，強烈推薦！」" data-en="&ldquo;A warning light came on and I was worried — went to Kin To for computer diagnostics and they found the cause immediately. Clear quote, fixed the same day, efficient service with a great attitude. Highly recommended!&rdquo;">「警告燈亮起好擔心，去鍵濤電腦診斷即刻搵出原因，報價清楚，即日修好，效率高，師傅態度好好，強烈推薦！」</span>
+                                                <h5 data-zh="李小姐" data-en="Ms. Li">李小姐</h5>
+                                                <span data-zh="SUV 車主" data-en="SUV Owner">SUV 車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -471,9 +430,9 @@
                                                 <img class="testimonial__image" alt="客戶" src="img/avatar-round-3.png" />
                                             </div>
                                             <div class="col-lg-7 col-md-8 col-12">
-                                                <span class="h3" data-zh="「懸掛有問題，去文楓師傅即診即修，報價清晰，工程質素好高，修好之後行車舒適咗好多。強烈推薦荃灣車主！」" data-en="&ldquo;Had a suspension issue — went to Man Fung and the technician diagnosed and fixed it on the spot. Clear quote, excellent workmanship, and the ride is so much more comfortable after the repair. Highly recommended for Tsuen Wan car owners!&rdquo;">「懸掛有問題，去文楓師傅即診即修，報價清晰，工程質素好高，修好之後行車舒適咗好多。強烈推薦荃灣車主！」</span>
-                                                <h5 data-zh="黃先生" data-en="Mr. Wong">黃先生</h5>
-                                                <span data-zh="Mazda 6 車主" data-en="Mazda 6 Owner">Mazda 6 車主</span>
+                                                <span class="h3" data-zh="「驗車前去鍵濤做全車檢查，師傅仔細認真，逐一解決問題，之後順利一次過通過驗車。服務可靠，誠信透明，下次定係再嚟！」" data-en="&ldquo;Went to Kin To for a pre-inspection check — the technician was careful and thorough, dealt with each issue one by one, and I passed the inspection smoothly first time. Reliable, honest, transparent. Definitely coming back!&rdquo;">「驗車前去鍵濤做全車檢查，師傅仔細認真，逐一解決問題，之後順利一次過通過驗車。服務可靠，誠信透明，下次定係再嚟！」</span>
+                                                <h5 data-zh="張先生" data-en="Mr. Cheung">張先生</h5>
+                                                <span data-zh="七人車車主" data-en="MPV Owner">七人車車主</span>
                                             </div>
                                         </div>
                                     </li>
@@ -485,19 +444,18 @@
             </section>
 
             <!-- CTA BANNER -->
-            <section class="text-center imagebg" data-gradient-bg='#134e4a,#0f766e,#083331,#134e4a'>
+            <section class="text-center imagebg" data-gradient-bg='#1e3a5f,#1d4ed8,#1e3a5f,#0f172a'>
                 <div class="container">
                     <div class="row">
                         <div class="col-md-8 col-lg-6">
                             <div class="cta">
-                                <h2 data-zh="愛車需要保養或維修？立即聯絡文楓！" data-en="Car needs servicing or repair? Contact Man Fung now!">愛車需要保養或維修？立即聯絡文楓！</h2>
-                                <a href="tel:+85291372025"
-                                    class="btn type--uppercase"
-                                    style="background-color:#99f6e4; border-color:#99f6e4; color:#134e4a;">
-                                    <span class="btn__text" data-zh="📞 立即致電 9137 2025" data-en="📞 Call Now 9137 2025">📞 立即致電 9137 2025</span>
+                                <h2 data-zh="愛車需要服務？立即致電鍵濤！" data-en="Need auto service? Call Kin To today!">愛車需要服務？立即致電鍵濤！</h2>
+                                <a href="tel:+85261515650" class="btn btn--primary type--uppercase"
+                                    style="background-color:#60a5fa; border-color:#60a5fa; color:#1e3a5f;">
+                                    <span class="btn__text" data-zh="🚗 立即致電 6151 5650" data-en="🚗 Call Now 6151 5650">🚗 立即致電 6151 5650</span>
                                 </a>
                                 <p class="type--fine-print">
-                                    <span data-zh="荃灣德士古道寶業大廈 · 每日09:00–17:30 · 全面維修保養 · 收費透明 · 誠信為本" data-en="Po Yip Building, Texaco Road, Tsuen Wan · Daily 9am–5:30pm · Comprehensive Services · Transparent Pricing · Integrity First">荃灣德士古道寶業大廈 · 每日09:00–17:30 · 全面維修保養 · 收費透明 · 誠信為本</span>
+                                    <span data-zh="荃灣沙咀道 · 技術可靠 · 誠信透明 · 一站式維修保養 · 各類車型適用" data-en="Sha Tsui Rd, Tsuen Wan · Reliable Workmanship · Honest &amp; Transparent · One-Stop Repair &amp; Servicing · All Vehicle Types">荃灣沙咀道 · 技術可靠 · 誠信透明 · 一站式維修保養 · 各類車型適用</span>
                                 </p>
                             </div>
                         </div>
@@ -510,38 +468,38 @@
                 <div class="container">
                     <div class="row justify-content-center">
                         <div class="col-md-10 col-lg-8 text-center">
-                            <h2 data-zh="聯絡我們 / 車廠位置" data-en="Contact Us / Workshop Location">聯絡我們 / 車廠位置</h2>
-                            <p class="lead" data-zh="歡迎致電查詢或親臨車廠，文楓汽車服務每日09:00至17:30恭候您的光臨。" data-en="Call to enquire or visit our workshop — Man Fung Motor Services welcomes you daily from 9am to 5:30pm." style="margin-bottom:24px;">
-                                歡迎致電查詢或親臨車廠，文楓汽車服務每日09:00至17:30恭候您的光臨。
+                            <h2 data-zh="聯絡我們 / 服務中心位置" data-en="Contact Us / Service Centre Location">聯絡我們 / 服務中心位置</h2>
+                            <p class="lead" data-zh="歡迎親臨本店，或致電查詢及預約服務。" data-en="Visit our service centre, or call us for enquiries and bookings." style="margin-bottom:24px;">
+                                歡迎親臨本店，或致電查詢及預約服務。
                             </p>
                         </div>
                     </div>
                     <div class="row justify-content-center">
                         <div class="col-md-4 col-lg-3">
                             <div class="boxed boxed--border bg--white">
-                                <h5 data-zh="車廠地址" data-en="Workshop Address">車廠地址</h5>
+                                <h5 data-zh="服務中心地址" data-en="Service Centre Address">服務中心地址</h5>
                                 <p>
-                                    荃灣德士古道62-70號<br/>
-                                    寶業大廈地下19號舖<br/><br/>
-                                    Shop 19, G/F, Po Yip Building<br/>
-                                    62-70 Texaco Road<br/>
+                                    荃灣沙咀道364-366號<br/>
+                                    邦成工業大廈7樓<br/>
+                                    7/F, Bonsun Industrial Building<br/>
+                                    364-366 Sha Tsui Road<br/>
                                     Tsuen Wan, Hong Kong
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="營業時間" data-en="Opening Hours">營業時間</h5>
                                 <p>
-                                    <span data-zh="每日：上午9時 – 下午5時30分" data-en="Daily: 9:00am – 5:30pm">每日：上午9時 – 下午5時30分</span>
+                                    <span data-zh="請致電查詢最新營業時間" data-en="Please call for current opening hours">請致電查詢最新營業時間</span>
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="聯絡電話" data-en="Contact Number">聯絡電話</h5>
                                 <p>
-                                    <a href="tel:+85291372025" style="font-size:1.2em; font-weight:700; color:#0f766e;">9137 2025</a><br/>
+                                    <a href="tel:+85261515650" style="font-size:1.2em; font-weight:700; color:#2563eb;">6151 5650</a><br/>
                                     <span class="type--fine-print" data-zh="歡迎致電查詢及預約" data-en="Call to enquire and book">歡迎致電查詢及預約</span>
                                 </p>
                                 <hr class="short" />
                                 <h5 data-zh="交通" data-en="Getting Here">交通</h5>
-                                <p data-zh="荃灣德士古道工業區 · 寶業大廈地下 · 車輛可直接到達 · 附近有充足泊車位" data-en="Texaco Road industrial area, Tsuen Wan · Ground floor of Po Yip Building · Vehicles drive directly to the shop · Ample nearby parking">
-                                    荃灣德士古道工業區 · 寶業大廈地下 · 車輛可直接到達 · 附近有充足泊車位
+                                <p data-zh="荃灣沙咀道，鄰近荃灣市中心，交通方便。" data-en="Sha Tsui Road, Tsuen Wan, near the town centre — convenient access.">
+                                    荃灣沙咀道，鄰近荃灣市中心，交通方便。
                                 </p>
                             </div>
                         </div>
@@ -550,7 +508,7 @@
                                 <h5 data-zh="地圖位置" data-en="Find Us on the Map">地圖位置</h5>
                                 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:4px;">
                                     <iframe
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16372.679369432357!2d114.10258868715822!3d22.368052600000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f9e6900054e9%3A0x6462162bdc5e89af!2z5paH5qWT5rG96LuK5pyN5YuZ!5e1!3m2!1sen!2shk!4v1775341307270!5m2!1sen!2shk"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16372.679369432357!2d114.10258868715822!3d22.368052600000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3403f8ecba17bbe9%3A0xe0c465bc28c9fd5c!2z6Y215r-k5rG96LuK5pyN5YuZ5YWs5Y-4!5e1!3m2!1sen!2shk!4v1775341374108!5m2!1sen!2shk"
                                         width="600"
                                         height="450"
                                         style="border:0; position:absolute; top:0; left:0; width:100%; height:100%;"
@@ -579,16 +537,16 @@
                         <div class="col-md-5 text-right text-center-xs">
                             <ul class="social-list list-inline list--hover">
                                 <li><a href="#"><i class="socicon socicon-facebook icon icon--xs"></i></a></li>
-                                <li><a href="#"><i class="socicon socicon-whatsapp icon icon--xs"></i></a></li>
+                                <li><a href="#"><i class="socicon socicon-instagram icon icon--xs"></i></a></li>
                             </ul>
                         </div>
                     </div>
                     <div class="row">
                         <div class="col-md-7">
-                            <span class="type--fine-print">&copy; <span class="update-year"></span> 文楓汽車服務 Man Fung Motor Services. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
+                            <span class="type--fine-print">&copy; <span class="update-year"></span> 鍵濤汽車服務公司. <span data-zh="版權所有。" data-en="All rights reserved.">版權所有。</span></span>
                         </div>
                         <div class="col-md-5 text-right text-center-xs">
-                            <a class="type--fine-print" href="tel:+85291372025">9137 2025</a>
+                            <a class="type--fine-print" href="tel:+85261515650">6151 5650</a>
                         </div>
                     </div>
                 </div>
